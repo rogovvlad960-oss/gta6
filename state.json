@@ -3254,7 +3254,7 @@
       },
       "trigger": "schedule"
     },
-    "last_schedule_slot": "2026-11-29T00:15",
+    "last_schedule_slot": "2026-11-29T00:30",
     "schedule_checks": [
       {
         "at": "2026-11-25T17:04:21.066797+00:00",
