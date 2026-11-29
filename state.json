@@ -3343,6 +3343,16 @@
         "image_hash": "e894407eef62675f6039ccf9d049219a54be7cae72b50492a2377fe6655aa488",
         "message_id": 37,
         "formatting_warning": "post_delivery_verification_failed"
+      },
+      {
+        "at": "2026-11-29T17:00:42.424426+00:00",
+        "kind": "poll",
+        "status": "pending",
+        "destination": "channel",
+        "event_key": "daily_poll_2026-11-29",
+        "poll_template": "guide",
+        "source_hashes": [],
+        "tokens": []
       }
     ],
     "examined": {
