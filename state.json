@@ -3971,6 +3971,10 @@
       "1f9915e8e3644d74573357dbfbf6323e6c42ae3dd4eed835a40b2a1263090311": {
         "until": "2026-11-29T14:30:43.701599+00:00",
         "reason": "no_supported_fresh_story"
+      },
+      "88c54074086365ca7ee6e6fcc11288458d6c2392ee1fc62ea1effd18812bcd35": {
+        "until": "2026-11-29T14:45:43.018515+00:00",
+        "reason": "no_supported_fresh_story"
       }
     },
     "last_selection": {
