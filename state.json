@@ -3815,26 +3815,6 @@
     ],
     "previous_examined_count": 69,
     "deferred": {
-      "14c926f574fc0f7307434de393531e527432b0dbb48af3bbb24ea3b8db1d0433": {
-        "until": "2026-11-27T06:00:42.118936+00:00",
-        "reason": "no_supported_fresh_story"
-      },
-      "0f4ba95c2de969f42cf7cc90b1cd6138faa6062f782176d2fe3f1e5ae5d4c9a4": {
-        "until": "2026-11-27T06:00:42.118936+00:00",
-        "reason": "no_supported_fresh_story"
-      },
-      "475694494ca58b43c16c1cc183ecb34a1dbb963d527ae9d7ca9690621aa71a90": {
-        "until": "2026-11-27T06:00:42.118936+00:00",
-        "reason": "no_supported_fresh_story"
-      },
-      "6983d1eca6b5be6f49ab313bdd828ca14d80534544489904970d32d84af930b8": {
-        "until": "2026-11-27T06:00:42.118936+00:00",
-        "reason": "no_supported_fresh_story"
-      },
-      "ecf0a2bf8b8902476e262e6ac9ed592087a9bf6e163ba89843eb0dfe994575e7": {
-        "until": "2026-11-27T06:00:42.118936+00:00",
-        "reason": "no_supported_fresh_story"
-      },
       "e3c5ad2e49364464b9967bc6b18c1b75b9cbb8a897257f284c9cbc5999536a81": {
         "until": "2026-11-28T11:30:41.910134+00:00",
         "reason": "no_supported_fresh_story"
@@ -3844,7 +3824,7 @@
         "reason": "no_supported_fresh_story"
       },
       "cab9a295211982156ab6809310b1f62164bac7fcd99be0c827df122f67fd0b17": {
-        "until": "2026-11-28T16:00:42.576730+00:00",
+        "until": "2026-11-29T07:00:43.576883+00:00",
         "reason": "no_supported_fresh_story"
       },
       "ec3f5e9dddc4c1be2557f7415ab3ffc137f186124f6318a111915b8597ef542e": {
@@ -3888,23 +3868,23 @@
         "reason": "no_supported_fresh_story"
       },
       "e48c9d9cd1bca5e416c5718f3aa82795d3bbf5ea32cd10b3d0e0ee35119ad379": {
-        "until": "2026-11-28T16:00:42.576730+00:00",
+        "until": "2026-11-29T07:00:43.576883+00:00",
         "reason": "no_supported_fresh_story"
       },
       "7f333f03c0a41168410d627d445c7d0c76aabfccdbd65ac7cb33c0cd617cba1d": {
-        "until": "2026-11-28T16:00:42.576730+00:00",
+        "until": "2026-11-29T07:00:43.576883+00:00",
         "reason": "no_supported_fresh_story"
       },
       "70417b9878d5560efecc25926537426b8a05ed5b60825ec287a6663a7c42893d": {
-        "until": "2026-11-28T16:00:42.576730+00:00",
+        "until": "2026-11-29T07:00:43.576883+00:00",
         "reason": "no_supported_fresh_story"
       },
       "fe62727a74137295c1e1c8b2d7822ceeb616fc2ebe96575cb80108f6b270742d": {
-        "until": "2026-11-28T15:30:43.871277+00:00",
+        "until": "2026-11-29T07:00:43.576883+00:00",
         "reason": "no_supported_fresh_story"
       },
       "a2dbc8098ac65ebb196cedf84a8c5a4d15f251f7f7e471f013e72de4cfb10b99": {
-        "until": "2026-11-28T15:15:44.581257+00:00",
+        "until": "2026-11-29T07:00:43.576883+00:00",
         "reason": "no_supported_fresh_story"
       }
     },
