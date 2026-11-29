@@ -3347,12 +3347,14 @@
       {
         "at": "2026-11-29T17:00:42.424426+00:00",
         "kind": "poll",
-        "status": "pending",
+        "status": "sent",
         "destination": "channel",
         "event_key": "daily_poll_2026-11-29",
         "poll_template": "guide",
         "source_hashes": [],
-        "tokens": []
+        "tokens": [],
+        "message_id": 38,
+        "poll_id": "5217481607815894896"
       }
     ],
     "examined": {
