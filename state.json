@@ -3447,6 +3447,10 @@
       {
         "at": "2026-11-29T15:31:17.636061+00:00",
         "code": "private_delivery_formatting_warning"
+      },
+      {
+        "at": "2026-11-29T20:15:46.867329+00:00",
+        "code": "RuntimeError"
       }
     ],
     "route": {
