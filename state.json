@@ -3248,7 +3248,7 @@
       },
       {
         "at": "2026-11-29T15:31:11.912813+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "russian_developer_in_gta6",
         "source_hashes": [
           "482ca77903a303c948c75fa23fc01d2c65fc2a333d2c8922228c46a17ef18722"
@@ -3340,7 +3340,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "e894407eef62675f6039ccf9d049219a54be7cae72b50492a2377fe6655aa488"
+        "image_hash": "e894407eef62675f6039ccf9d049219a54be7cae72b50492a2377fe6655aa488",
+        "message_id": 37,
+        "formatting_warning": "post_delivery_verification_failed"
       }
     ],
     "examined": {
