@@ -31,6 +31,7 @@ async function provider(request,env){
  const digest=hex(await crypto.subtle.digest('SHA-256',encoder.encode(raw))),expected=await signature(env,request.method+'\n'+path+'\n'+stamp+'\n'+digest+'\n'+idem);
  if(request.headers.get('X-Lester-Signature')!==expected)return new Response('unauthorized',{status:403});
  if(path==='/v3/runtime/assets-key')return Response.json({data:{key:env.ASSET_ENCRYPTION_KEY}});
+ if(!env.HEYGEN_API_KEY)return Response.json({error:'heygen_secret_missing'},{status:503});
  const r=await fetch('https://api.heygen.com'+path,{method:request.method,headers:{'User-Agent':'curl/8.5.0','X-Api-Key':env.HEYGEN_API_KEY,'Content-Type':'application/json',...(idem?{'Idempotency-Key':idem}:{})},body:request.method==='GET'?undefined:raw});const data=await r.text();
  if(path==='/v3/users/me'&&r.ok){const d=JSON.parse(data);return Response.json({data:{wallet:d.data.wallet}});}
  return new Response(data,{status:r.status,headers:{'Content-Type':'application/json'}});
@@ -39,7 +40,7 @@ export default {
  async fetch(request,env,ctx){
   try{
    const url=new URL(request.url);
-   if(url.pathname!=='/')env=await runtimeEnv(env);
+   env=await runtimeEnv(env);
    if(url.pathname==='/admin/status'){
     if(request.headers.get('X-Lester-Admin')!==env.REVIEW_ADMIN_SECRET||!env.REVIEW_ADMIN_SECRET)return new Response('forbidden',{status:403});
     let state=null,balance=null,bot=null;
@@ -49,7 +50,7 @@ export default {
     return Response.json({configured:balance!==null&&bot==='GTA6NewsHustleBot'&&!!state,balance,bot,control_readable:!!state,friend_joined:!!state?.friend_id,drafts:state?Object.values(state.drafts).map(d=>({id:d.id,version:d.version,status:d.status,feedback:d.feedback||[]})):[]});
    }
    if(url.pathname.startsWith('/provider/'))return await provider(request,env);
-   if(request.method==='GET')return Response.json({service:'Lester private video approvals',daily_hour_moscow:12,approval_required:true,setup_required:!/^[0-9]+:/.test(env.TELEGRAM_BOT_TOKEN||'')||/codex|placeholder|proxy/i.test(env.HEYGEN_API_KEY||'')});
+   if(request.method==='GET')return Response.json({service:'Lester private video approvals',daily_hour_moscow:12,approval_required:true,setup_required:!/^[0-9]+:/.test(env.TELEGRAM_BOT_TOKEN||'')||!env.HEYGEN_API_KEY||/codex|placeholder|proxy/i.test(env.HEYGEN_API_KEY||'')});
    if(url.pathname!=='/telegram'||request.headers.get('X-Telegram-Bot-Api-Secret-Token')!==env.WEBHOOK_SECRET)return new Response('forbidden',{status:403});
    const update=await request.json(),cb=update.callback_query,m=update.message,actor=(cb||m)?.from,chat=(cb?.message||m)?.chat;
    if(!actor||chat?.type!=='private')return new Response('ok');
