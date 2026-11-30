@@ -3,8 +3,8 @@ import hashlib,hmac,json,os,time,urllib.request
 def api(path,data=None,idem=None):
  method='POST'if data is not None else'GET';raw=json.dumps(data,ensure_ascii=False).encode()if data is not None else b'';base=os.environ.get('LESTER_PROVIDER_URL')
  if base:
-  stamp=str(int(time.time()));signed='\n'.join([method,path,stamp,hashlib.sha256(raw).hexdigest(),idem or'']);signature=hmac.new(os.environ['TELEGRAM_BOT_TOKEN'].encode(),signed.encode(),hashlib.sha256).hexdigest();headers={'Content-Type':'application/json','X-Lester-Time':stamp,'X-Lester-Signature':signature,**({'Idempotency-Key':idem}if idem else{})};url=base+'/provider'+path
- else:headers={'X-Api-Key':os.environ['HEYGEN_API_KEY'],'Content-Type':'application/json',**({'Idempotency-Key':idem}if idem else{})};url='https://api.heygen.com'+path
+  stamp=str(int(time.time()));signed='\n'.join([method,path,stamp,hashlib.sha256(raw).hexdigest(),idem or'']);signature=hmac.new(os.environ['TELEGRAM_BOT_TOKEN'].encode(),signed.encode(),hashlib.sha256).hexdigest();headers={'User-Agent':'curl/8.5.0','Content-Type':'application/json','X-Lester-Time':stamp,'X-Lester-Signature':signature,**({'Idempotency-Key':idem}if idem else{})};url=base+'/provider'+path
+ else:headers={'User-Agent':'curl/8.5.0','X-Api-Key':os.environ['HEYGEN_API_KEY'],'Content-Type':'application/json',**({'Idempotency-Key':idem}if idem else{})};url='https://api.heygen.com'+path
  req=urllib.request.Request(url,headers=headers,data=raw if data is not None else None,method=method)
  try:
   with urllib.request.urlopen(req,timeout=150)as response:return json.load(response)

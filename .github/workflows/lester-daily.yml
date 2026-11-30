@@ -40,6 +40,9 @@ jobs:
         run: |
           python3 -m unittest lester_daily.test_control -q
           node --check lester_daily/worker.mjs
+      - name: Verify signed provider connection without generation
+        if: inputs.operation != 'event'
+        run: python3 -c "from lester_daily.provider import balance; assert isinstance(balance(), float); print('provider_connection_verified')"
       - name: Daily production or reviewer event
         if: github.event_name != 'push' && inputs.operation != 'validate'
         run: python3 -m lester_daily.main

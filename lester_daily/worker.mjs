@@ -18,7 +18,7 @@ async function provider(request,env){
  const raw=request.method==='GET'?'':await request.text();if(raw.length>50000)return new Response('too_large',{status:413});
  const digest=hex(await crypto.subtle.digest('SHA-256',encoder.encode(raw))),expected=await signature(env,request.method+'\n'+path+'\n'+stamp+'\n'+digest+'\n'+idem);
  if(request.headers.get('X-Lester-Signature')!==expected)return new Response('unauthorized',{status:403});
- const r=await fetch('https://api.heygen.com'+path,{method:request.method,headers:{'X-Api-Key':env.HEYGEN_API_KEY,'Content-Type':'application/json',...(idem?{'Idempotency-Key':idem}:{})},body:request.method==='GET'?undefined:raw});const data=await r.text();
+ const r=await fetch('https://api.heygen.com'+path,{method:request.method,headers:{'User-Agent':'curl/8.5.0','X-Api-Key':env.HEYGEN_API_KEY,'Content-Type':'application/json',...(idem?{'Idempotency-Key':idem}:{})},body:request.method==='GET'?undefined:raw});const data=await r.text();
  if(path==='/v3/users/me'&&r.ok){const d=JSON.parse(data);return Response.json({data:{wallet:d.data.wallet}});}
  return new Response(data,{status:r.status,headers:{'Content-Type':'application/json'}});
 }
