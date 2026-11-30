@@ -3712,12 +3712,14 @@
       {
         "at": "2026-11-30T17:00:43.536102+00:00",
         "kind": "poll",
-        "status": "pending",
+        "status": "sent",
         "destination": "channel",
         "event_key": "daily_poll_2026-11-30",
         "poll_template": "heist",
         "source_hashes": [],
-        "tokens": []
+        "tokens": [],
+        "message_id": 41,
+        "poll_id": "5219733407629580341"
       }
     ],
     "examined": {
