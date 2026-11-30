@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "daily_hour_moscow": 12,
+  "daily_cap_usd": 1.5,
+  "rolling_30_day_cap_usd": 45,
+  "paid_retries": false,
+  "friend_username": "jpolenov",
+  "channel": "@lesterdossier",
+  "voice_id": "QEF8raluSYcaxHB4OAxv",
+  "voice_model": "eleven_v3",
+  "portrait_asset_id": "5c395b8be3134ae09fe12db647606d5c",
+  "owner_approval_required": true,
+  "approval_any_reviewer": true,
+  "initial_approval_at": "2026-11-30",
+  "estimated_similar_video_usd": 0.95,
+  "publish_as_document": true
+}

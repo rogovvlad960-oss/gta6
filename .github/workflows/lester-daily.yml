@@ -1,0 +1,45 @@
+name: Lester daily video and private approval
+on:
+  schedule:
+    - cron: '0 9 * * *' # 12:00 Moscow; independent Cloudflare fallback
+  push:
+    branches: [main]
+    paths: ['lester_daily/**', '.github/workflows/lester-daily.yml']
+  workflow_dispatch:
+    inputs:
+      operation:
+        type: choice
+        options: [daily, event, validate]
+        default: daily
+      event:
+        type: string
+        required: false
+        description: Encrypted authenticated Telegram event; never raw private feedback
+permissions:
+  contents: write
+concurrency:
+  group: lester-${{ inputs.operation == 'event' && 'review-events' || 'daily-build' }}
+  cancel-in-progress: false
+jobs:
+  lester:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      NEWSROOM_LLM_KEY: ${{ secrets.NEWSROOM_LLM_KEY }}
+      GITHUB_TOKEN: ${{ github.token }}
+      LESTER_OPERATION: ${{ inputs.operation || 'daily' }}
+      LESTER_EVENT: ${{ inputs.event || '' }}
+      LESTER_PROVIDER_URL: https://lester-review-bot.lesterdossier-rogovvlad960.workers.dev
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check -r newsroom_private/requirements.txt
+      - name: Offline approval, privacy and budget checks
+        run: |
+          python3 -m unittest lester_daily.test_control -q
+          node --check lester_daily/worker.mjs
+      - name: Daily production or reviewer event
+        if: github.event_name != 'push' && inputs.operation != 'validate'
+        run: python3 -m lester_daily.main
