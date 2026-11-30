@@ -27,9 +27,9 @@ def balance():
  return current()
 def money_text(s,spent=None):
  try:b=balance()
- except Exception:return (f'Списано HeyGen за эту генерацию: ${spent:.2f}\n'if spent is not None else'')+'Баланс сейчас недоступен: внешний HeyGen ещё не подключён или не отвечает. Число оставшихся генераций не выдумываю.'
+ except Exception:return (f'Изменение баланса HeyGen за время сборки: ${spent:.2f}\n'if spent is not None else'')+'Баланс сейчас недоступен: внешний HeyGen ещё не подключён или не отвечает. Число оставшихся генераций не выдумываю.'
  costs=[x['usd']for x in s.data['costs'][-5:]if x.get('usd',0)>0];average=sum(costs)/len(costs)if costs else CONFIG['estimated_similar_video_usd'];count=int(b/average)if average>0 else 0
- return (f'Списано HeyGen за эту генерацию: ${spent:.2f}\n'if spent is not None else'')+f'Баланс HeyGen: ${b:.2f}\nПримерно {count} похожих роликов при цене ${average:.2f} за ролик. Это оценка; цена зависит от длительности.\nЛимит: ${CONFIG["daily_cap_usd"]:.2f}/день, до $45 за 30 дней; платные переделки отдельно.'
+ return (f'Изменение баланса HeyGen за время сборки: ${spent:.2f}\n'if spent is not None else'')+f'Баланс HeyGen: ${b:.2f}\nПримерно {count} похожих роликов при цене ${average:.2f} за ролик. Это оценка; цена зависит от длительности.\nЛимит: ${CONFIG["daily_cap_usd"]:.2f}/день, до $45 за 30 дней; платные переделки отдельно.'
 def buttons(d):return {'inline_keyboard':[[{'text':'Выложить','callback_data':f'rv:p:{d["id"]}:{d["version"]}'},{'text':'Переделать','callback_data':f'rv:r:{d["id"]}:{d["version"]}'}]]}
 def deliver(s,d,cid):
  r=m.telegram('sendDocument',{'chat_id':cid,'document':d['file_id'],'caption':d['caption'],'caption_entities':d['entities'],'reply_markup':buttons(d)})
@@ -40,6 +40,11 @@ def disable_buttons(d):
  for ref in d.get('messages',[]):
   try:m.telegram('editMessageReplyMarkup',{**ref,'reply_markup':{'inline_keyboard':[]}})
   except Exception:pass
+
+def demo_menu(s,cid):
+ if cid in s.data.setdefault('demo_menus',[]):return
+ say(cid,'Тест пульта согласования: эти две кнопки ничего не публикуют и не тратят деньги. Боевые кнопки будут приходить под новым MP4. Для тестовых правок нажми «Переделать (тест)».',reply_markup={'inline_keyboard':[[{'text':'Выложить (тест)','callback_data':'rv:dp:demo:1'},{'text':'Переделать (тест)','callback_data':'rv:dr:demo:1'}]]})
+ s.data['demo_menus'].append(cid);s.save()
 
 def allowed(s,uid):return uid in s.data['reviewers']
 def handle(update):
@@ -55,7 +60,10 @@ def handle(update):
  if callback:
   parts=callback.get('data','').split(':')
   if len(parts)!=4 or parts[0]!='rv':return {'ignored':'unknown_button'}
-  _,action,key,version=parts;d=s.data['drafts'].get(key)
+  _,action,key,version=parts
+  if action=='dp':say(uid,'Тест публикации пройден: никаких сообщений в канал не отправлено. Для настоящего ролика нужна его актуальная кнопка «Выложить».');return {'demo_publish_verified':True}
+  if action=='dr':s.data['pending_edits'][str(uid)]='demo';s.save();say(uid,'Напиши тестовую правку ответом на это сообщение: она сохранится, но платная генерация не запустится.',reply_markup={'force_reply':True});return {'demo_awaiting_edits':True}
+  d=s.data['drafts'].get(key)
   if not d or str(d['version'])!=version or d['status']!='review':say(uid,'Эта версия уже устарела или обработана. Используй кнопки под последней версией.');return {'stale':True}
   if action=='r':
    d['status']='revision_requested';s.data['pending_edits'][str(uid)]=key;s.save();disable_buttons(d);say(uid,'Напиши правки ответом на это сообщение. Платную перегенерацию голоса или аватара без отдельного согласия не запускаю.',reply_markup={'force_reply':True,'selective':True});return {'awaiting_edits':True}
@@ -75,12 +83,15 @@ def handle(update):
   if pending:
    d=pending[-1]
    if not any(x['chat_id']==cid for x in d.get('messages',[])):deliver(s,d,cid)
+  demo_menu(s,cid)
   return {'started':True}
  if text.startswith('/balance'):say(cid,money_text(s));return {'balance_sent':True}
  key=s.data['pending_edits'].get(str(uid))
  if not key and msg.get('reply_to_message'):
   reply_id=msg['reply_to_message']['message_id']
   key=next((d['id']for d in s.data['drafts'].values()if any(x['chat_id']==cid and x['message_id']==reply_id for x in d.get('messages',[]))and d['status']in('review','revision_requested')),None)
+ if text and key=='demo':
+  s.data.setdefault('demo_feedback',[]).append({'from':uid,'text':text[:5000],'at':e.stamp()});s.data['pending_edits'].pop(str(uid),None);s.save();say(cid,'Тестовая правка сохранена. Никаких списаний и публикаций.');return {'demo_feedback_received':True}
  if text and key:
   d=s.data['drafts'][key];d['status']='revision_requested';d.setdefault('feedback',[]).append({'at':e.stamp(),'from':uid,'text':text[:5000]});s.data['pending_edits'].pop(str(uid),None);d['revision_pending']=True;s.save();disable_buttons(d)
   for reviewer in s.data['reviewers']:say(reviewer,'Правки к ролику сохранены. Текст/цвет/расположение можно изменить на существующих материалах. Замена озвучки или анимации потребует отдельного подтверждения стоимости.')

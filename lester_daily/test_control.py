@@ -13,6 +13,13 @@ class ControlTests(unittest.TestCase):
   MemoryStore.shared={'owner_id':1,'friend_username':'jpolenov','reviewers':[1,2],'drafts':{'d':{'id':'d','version':1,'status':'review','file_id':'file','caption':'text','entities':[],'messages':[]}},'days':{},'events':[],'pending_edits':{},'costs':[]}
   self.store=patch.object(c,'Store',MemoryStore);self.store.start();self.addCleanup(self.store.stop)
  def callback(self,event,uid,action):return {'update_id':event,'callback_query':{'id':'cb','from':{'id':uid},'data':'rv:'+action+':d:1','message':{'chat':{'id':uid,'type':'private'}}}}
+ def test_demo_publish_does_not_send_to_channel(self):
+  with patch.object(c,'say'),patch.object(c.m,'telegram',side_effect=AssertionError('Demo cannot publish')):self.assertTrue(c.handle(self.callback(1,1,'dp'))['demo_publish_verified'])
+ def test_demo_revision_only_records_feedback(self):
+  with patch.object(c,'say'):
+   self.assertTrue(c.handle(self.callback(1,1,'dr'))['demo_awaiting_edits'])
+   result=c.handle({'update_id':2,'message':{'from':{'id':1},'chat':{'id':1,'type':'private'},'text':'субтитры ниже'}})
+  self.assertTrue(result['demo_feedback_received']);self.assertEqual(MemoryStore.shared['demo_feedback'][0]['text'],'субтитры ниже')
  def test_encrypted_round_trip_hides_feedback(self):
   with patch.dict(os.environ,{'TELEGRAM_BOT_TOKEN':'dummy'}):
    box=c.pack({'feedback':'private feedback'});self.assertNotIn('private feedback',json.dumps(box));self.assertEqual(c.unpack(box),{'feedback':'private feedback'})
@@ -49,6 +56,9 @@ class ControlTests(unittest.TestCase):
 class PaidGuardsTests(unittest.TestCase):
  def setUp(self):
   MemoryStore.shared={'days':{'day':{'balance_before':2,'jobs':{}}},'costs':[]};self.p=patch('lester_daily.generate.Store',MemoryStore);self.p.start();self.addCleanup(self.p.stop)
+ def test_disabled_setup_never_calls_paid_provider(self):
+  from .generate import initial
+  with patch('lester_daily.generate.h.balance',side_effect=AssertionError('No provider while disabled')),patch.dict(c.CONFIG,{'enabled':False}):self.assertEqual(initial()['idle'],'setup_required_no_paid_generation')
  def test_same_paid_stage_is_not_submitted_twice(self):
   from .generate import paid
   with patch('lester_daily.generate.h.balance',return_value=2),patch('lester_daily.generate.h.api',return_value={'data':{'id':'one'}})as api:

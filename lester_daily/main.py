@@ -6,6 +6,9 @@ def main():
  if operation=='bootstrap':
   from .bootstrap import main as initialize,install_runtime_credentials
   result=initialize();install_runtime_credentials();result['encrypted_runtime_credentials_installed']=True
+  from .control import demo_menu
+  store=Store();store.load()
+  for reviewer in list(store.data['reviewers']):demo_menu(store,reviewer)
  elif operation=='event':
   from .control import handle
   update=unpack(json.loads(base64.b64decode(os.environ['LESTER_EVENT'])));result=handle(update)
