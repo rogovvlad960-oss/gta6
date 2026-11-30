@@ -5,12 +5,20 @@ async function key(env){return crypto.subtle.importKey('raw',await crypto.subtle
 async function seal(env,data){const nonce=crypto.getRandomValues(new Uint8Array(12));return {nonce:b64(nonce),data:b64(await crypto.subtle.encrypt({name:'AES-GCM',iv:nonce,additionalData:encoder.encode('lester-review')},await key(env),encoder.encode(JSON.stringify(data))))};}
 async function open(env,data){return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:un64(data.nonce),additionalData:encoder.encode('lester-review')},await key(env),un64(data.data))));}
 async function gh(env,path,body){
- const payload=body?{kind:'dispatch',operation:body.inputs.operation,event:body.inputs.event||''}:{kind:'read_control',raw:path.endsWith('&raw=1')};
+ const payload=body?{kind:'dispatch',operation:body.inputs.operation,event:body.inputs.event||''}:{kind:path.includes('runtime-credentials')?'read_runtime':'read_control',raw:path.endsWith('&raw=1')};
  if(!env.CLOCK)throw Error('dispatch_binding_missing');
  return env.CLOCK.fetch(new Request('https://clock.internal/review-dispatch',{method:'POST',headers:{'Content-Type':'application/json','X-Lester-Dispatch':env.REVIEW_DISPATCH_SECRET},body:JSON.stringify(payload)}));
 }
 async function tg(env,method,body){return fetch('https://api.telegram.org/bot'+env.TELEGRAM_BOT_TOKEN+'/'+method,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});}
 async function dispatch(env,operation,event){const r=await gh(env,'actions/workflows/lester-daily.yml/dispatches',{ref:'main',inputs:{operation,event:event?b64(encoder.encode(JSON.stringify(await seal(env,event)))):''}});if(r.status!==204)throw Error('review_dispatch_failed');}
+let runtimeCache=null,runtimeAt=0;
+async function runtimeEnv(env){
+ if(!runtimeCache||Date.now()-runtimeAt>60000){
+  const r=await gh(env,'contents/runtime-credentials.json?ref=newsroom-state');if(!r.ok)throw Error('runtime_credentials_pending');const file=await r.json(),box=JSON.parse(new TextDecoder().decode(un64(file.content.replace(/\s/g,''))));
+  const privateKey=await crypto.subtle.importKey('pkcs8',un64(env.RUNTIME_PRIVATE_KEY),{name:'RSA-OAEP',hash:'SHA-256'},false,['decrypt']);const raw=await crypto.subtle.decrypt('RSA-OAEP',privateKey,un64(box.key));const aes=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);runtimeCache=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:un64(box.nonce),additionalData:encoder.encode('lester-runtime')},aes,un64(box.data))));runtimeAt=Date.now();
+ }
+ return {...env,TELEGRAM_BOT_TOKEN:runtimeCache.telegram_token,HEYGEN_API_KEY:runtimeCache.heygen_token||env.HEYGEN_API_KEY};
+}
 let cached=null,cachedAt=0;
 async function reviewers(env){if(cached&&Date.now()-cachedAt<30000)return cached;const r=await gh(env,'contents/review-control.json?ref=newsroom-state');if(!r.ok)throw Error('review_state_unavailable');const d=await r.json();const box=d.encoding==='none'?await(await gh(env,'contents/review-control.json?ref=newsroom-state&raw=1')).json():JSON.parse(new TextDecoder().decode(un64(d.content.replace(/\s/g,''))));cached=await open(env,box);cachedAt=Date.now();return cached;}
 const hex=b=>Array.from(new Uint8Array(b),v=>v.toString(16).padStart(2,'0')).join('');
@@ -31,6 +39,7 @@ export default {
  async fetch(request,env,ctx){
   try{
    const url=new URL(request.url);
+   if(url.pathname!=='/')env=await runtimeEnv(env);
    if(url.pathname==='/admin/status'){
     if(request.headers.get('X-Lester-Admin')!==env.REVIEW_ADMIN_SECRET||!env.REVIEW_ADMIN_SECRET)return new Response('forbidden',{status:403});
     let state=null,balance=null,bot=null;

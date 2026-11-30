@@ -43,7 +43,7 @@ class ControlTests(unittest.TestCase):
   self.assertIn('$2.18',text);self.assertIn('Примерно 2',text);self.assertIn('оценка',text)
  def test_paid_voice_edit_never_auto_runs(self):self.assertIsNone(free_edit_settings('поменяй голос и ударение',{}))
  def test_free_caption_edit(self):
-  s=free_edit_settings('субтитры уменьши на 20% и опусти ниже',{});self.assertEqual(s['subtitle_size'],42);self.assertEqual(s['subtitle_y'],1480)
+  s=free_edit_settings('субтитры уменьши на 20% и опусти ниже',{});self.assertEqual(s['subtitle_size'],42);self.assertEqual(s['subtitle_y'],1520)
  def test_known_stress_is_explicit(self):self.assertIn('пога́с',normalize_speech('GTA 6 погас'))
 
 class PaidGuardsTests(unittest.TestCase):

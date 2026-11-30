@@ -4,8 +4,8 @@ from .control import Store,unpack,say
 def main():
  operation=os.environ.get('LESTER_OPERATION','daily')
  if operation=='bootstrap':
-  from .bootstrap import main as initialize
-  result=initialize()
+  from .bootstrap import main as initialize,install_runtime_credentials
+  result=initialize();install_runtime_credentials();result['encrypted_runtime_credentials_installed']=True
  elif operation=='event':
   from .control import handle
   update=unpack(json.loads(base64.b64decode(os.environ['LESTER_EVENT'])));result=handle(update)

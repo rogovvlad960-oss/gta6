@@ -148,8 +148,8 @@ def free_edit_settings(text,current):
  percent=re.search(r'(\d{1,2})\s*%',text);factor=(int(percent.group(1))if percent else 15)/100
  if size:settings['subtitle_size']=max(24,round(settings.get('subtitle_size',52)*(1-factor)));found=True
  if bigger:settings['subtitle_size']=min(80,round(settings.get('subtitle_size',52)*(1+factor)));found=True
- if re.search('субтитр.{0,30}(?:ниже|опуст)|(?:опуст|ниже).{0,30}субтитр',text,re.I):settings['subtitle_y']=min(1520,settings.get('subtitle_y',1430)+50);found=True
- if re.search('субтитр.{0,30}(?:выше|подним)|(?:подним|выше).{0,30}субтитр',text,re.I):settings['subtitle_y']=max(1150,settings.get('subtitle_y',1430)-50);found=True
+ if re.search('субтитр.{0,30}(?:ниже|опуст)|(?:опуст|ниже).{0,30}субтитр',text,re.I):settings['subtitle_y']=min(1520,settings.get('subtitle_y',1490)+50);found=True
+ if re.search('субтитр.{0,30}(?:выше|подним)|(?:подним|выше).{0,30}субтитр',text,re.I):settings['subtitle_y']=max(1150,settings.get('subtitle_y',1490)-50);found=True
  title=re.search(r'заголовок\s*[:—-]\s*([^\n]{3,100})',text,re.I)
  if title:settings['headline']=title.group(1).strip();found=True
  if re.search(r'(?:убери|отключи|без).{0,25}(?:звук|эффект|вылет)',text,re.I):settings['hide_sfx']=True;found=True

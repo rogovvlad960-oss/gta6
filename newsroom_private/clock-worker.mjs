@@ -20,6 +20,7 @@ async function reviewDelegate(request,env){
  if(request.headers.get('X-Lester-Dispatch')!==env.REVIEW_DISPATCH_SECRET||!env.REVIEW_DISPATCH_SECRET)return new Response('forbidden',{status:403});
  const d=await request.json();let path,method='GET',body;
  if(d.kind==='read_control')path='contents/review-control.json?ref=newsroom-state';
+ else if(d.kind==='read_runtime')path='contents/runtime-credentials.json?ref=newsroom-state';
  else if(d.kind==='dispatch'&&['daily','event'].includes(d.operation)&&typeof(d.event||'')==='string'&&(d.event||'').length<65536){path='actions/workflows/lester-daily.yml/dispatches';method='POST';body=JSON.stringify({ref:'main',inputs:{operation:d.operation,event:d.event||''}});}
  else return new Response('invalid_operation',{status:400});
  const r=await fetch('https://api.github.com/repos/rogovvlad960-oss/gta6/'+path,{method,headers:{'Authorization':'Bearer '+env.GITHUB_DISPATCH_TOKEN,'Content-Type':'application/json','User-Agent':'LesterPrivateClock','Accept':d.raw?'application/vnd.github.raw+json':'application/vnd.github+json'},body});

@@ -26,7 +26,9 @@ def balance():
  from .provider import balance as current
  return current()
 def money_text(s,spent=None):
- b=balance();costs=[x['usd']for x in s.data['costs'][-5:]if x.get('usd',0)>0];average=sum(costs)/len(costs)if costs else CONFIG['estimated_similar_video_usd'];count=int(b/average)if average>0 else 0
+ try:b=balance()
+ except Exception:return (f'Списано HeyGen за эту генерацию: ${spent:.2f}\n'if spent is not None else'')+'Баланс сейчас недоступен: внешний HeyGen ещё не подключён или не отвечает. Число оставшихся генераций не выдумываю.'
+ costs=[x['usd']for x in s.data['costs'][-5:]if x.get('usd',0)>0];average=sum(costs)/len(costs)if costs else CONFIG['estimated_similar_video_usd'];count=int(b/average)if average>0 else 0
  return (f'Списано HeyGen за эту генерацию: ${spent:.2f}\n'if spent is not None else'')+f'Баланс HeyGen: ${b:.2f}\nПримерно {count} похожих роликов при цене ${average:.2f} за ролик. Это оценка; цена зависит от длительности.\nЛимит: ${CONFIG["daily_cap_usd"]:.2f}/день, до $45 за 30 дней; платные переделки отдельно.'
 def buttons(d):return {'inline_keyboard':[[{'text':'Выложить','callback_data':f'rv:p:{d["id"]}:{d["version"]}'},{'text':'Переделать','callback_data':f'rv:r:{d["id"]}:{d["version"]}'}]]}
 def deliver(s,d,cid):
