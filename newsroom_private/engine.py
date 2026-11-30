@@ -263,6 +263,15 @@ def resolve_evidence(draft, catalog, posts=None):
     draft['citations'] = list(dict.fromkeys((c['url'] for c in draft['claims'])))
     return draft
 
+def attribute_secondary_report(draft,posts):
+    """A secondary source establishes a report, not the underlying game mechanic."""
+    if not CONFIG.get('allow_rumors') or draft.get('kind')not in('fact','analysis'):return
+    claims=draft.get('claims',[]);selected={p['url']for p in posts if p['id']in draft.get('source_ids',[])}
+    if not claims or any(official(c.get('url',''))or c.get('url')not in selected for c in claims):return
+    draft['kind']='rumor'
+    if not attributed_report(draft['body']):draft['body']='По словам автора публикации: '+draft['body']
+    print(json.dumps({'editorial_result':'secondary_source_report_attributed'}))
+
 def generate(posts, proofs, state, target_posts=None, urgent_only=False, reference_test=False, editor_history=None):
     """Paid endpoint only reachable after explicit cost opt-in AND nonzero hard budget."""
     if os.environ.get('NEWSROOM_AI_SPEND_APPROVED') != 'true':
@@ -281,7 +290,7 @@ def generate(posts, proofs, state, target_posts=None, urgent_only=False, referen
               'передавая сообщение с естественной атрибуцией: «по словам автора», «игроки сообщают» или «как пишет [имя]». '
               'Не писать «пока не подтверждено», «подтверждения нет», «это слухи» и не ставить бейджи СЛУХ. Пересказывай содержание по существу, не превращая чужое утверждение в установленный факт. URL и чужие handles в тексте не нужны; имя источника при атрибуции допустимо. '
               'Для rumor укажи точные source_ids; evidence_refs можно опустить — цитаты автоматически привяжем к выбранным POSTS. Это доказательство наличия сообщения, не его истинности. '
-              'Для fact/analysis нужны относящиеся именно к теме PROOFS с primary=true. Явно опровергнутое не подавать как вероятную новость. '
+              'kind=fact/analysis допускается только при относящемся именно к теме PROOFS с primary=true. Если тема взята из вторичного POSTS, выбери kind=rumor и естественную атрибуцию; не ставь fact по уверенной формулировке чужого поста. Явно опровергнутое не подавать как вероятную новость. '
               'Не выдумывай детали, инсайдерский доступ и отсутствующие сообщения. Реклама, розыгрыши и повторы запрещены. '
               'Заголовок до 9 слов, body150–550знаков,2–3короткихабзаца. Одну важную фразу выдели **так**,до70символов. '
               'Используй 2–4 разных уместных эмодзи по смыслу, а не один значок только в заголовке: 💸 деньги, 🚗 транспорт, 🔫 оружие, 💣 взрывы, 🗺️ мир, 🎥 видео, ❗️ важная деталь. Не ставь два эмодзи подряд, даже разделённых пробелом: между ними нужен содержательный текст. '
@@ -313,6 +322,7 @@ def generate(posts, proofs, state, target_posts=None, urgent_only=False, referen
             d[key] = separate_emoji(d[key])
     try:
         resolve_evidence(d, catalog, posts)
+        attribute_secondary_report(d, posts)
         if set(d) - {'kind', 'title', 'body', 'event_key', 'source_ids', 'citations', 'claims', 'priority'}:
             raise ValueError('unexpected_model_fields')
         validate_draft(d, posts, proofs)
@@ -330,7 +340,7 @@ def generate(posts, proofs, state, target_posts=None, urgent_only=False, referen
                      'не добавлены новые подробности, чужое утверждение естественно атрибутировано автору или передано как возможность. Не требуй фразы «не подтверждено» или ярлыка «слух». '
                      'Не отклоняй слух только потому, что его содержание не подтверждено: читатель должен понимать неопределённость из текста, без отдельного бейджа. '
                      'Для fact/analysis каждое фактическое утверждение обязано подтверждаться относящимся к теме PROOFS. '
-                     'Для всех: reject за выдуманные детали, явное противоречие первоисточнику, неверные цитаты, рекламу, повтор или имитацию инсайдерского доступа. '
+                     'Для всех: reject за выводы о качестве игры, механике, стабильности или отсутствии лагов, которых нет в исходнике; должность разработчика не доказывает качество сетевого кода. Reject за выдуманные детали, явное противоречие первоисточнику, неверные цитаты, рекламу, повтор или имитацию инсайдерского доступа. '
                      'URL и ссылки на источники только в служебных полях; естественная атрибуция по имени в body допустима. Проверяй краткость и наличие уместной сухой иронии. '
                      'urgent_confirmed=true только для доказанного свежего официального значимого события. '
                      'Верни JSON {"approved":true|false,"urgent_confirmed":true|false,"reason":"коротко"}.')

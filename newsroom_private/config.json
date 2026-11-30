@@ -68,5 +68,6 @@
     "keep_original": true,
     "permission_required": true
   },
-  "video_reuse_permissions": {}
+  "video_reuse_permissions": {},
+  "channel_custom_emoji_enabled": false
 }

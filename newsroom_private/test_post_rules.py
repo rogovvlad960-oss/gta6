@@ -39,6 +39,16 @@ class RulesTests(unittest.TestCase):
  def test_style_preflight_rejects_unformatted_post(self):
   from .monitor import check_post_style
   with self.assertRaisesRegex(RuntimeError,'required_post_formatting_missing'):check_post_style('Текст\n\n@lesterdossier',[])
+ def test_secondary_fact_is_attributed_instead_of_false_primary_claim(self):
+  from . import engine
+  source={'id':'s/1','url':'https://t.me/s/1','text':'Авторы сообщают об изменении игры.'};d={'kind':'fact','body':source['text'],'source_ids':['s/1'],'claims':[{'url':source['url'],'quote':source['text']}]}
+  engine.attribute_secondary_report(d,[source]);self.assertEqual(d['kind'],'rumor');self.assertTrue(engine.attributed_report(d['body']))
+ def test_channel_fallback_keeps_rich_text_without_claiming_premium(self):
+  from . import monitor
+  from unittest.mock import patch
+  expected=[{'type':'bold','offset':0,'length':1},{'type':'custom_emoji','offset':0,'length':1,'custom_emoji_id':'1'}]
+  with patch.dict(monitor.e.CONFIG,{'delivery_target':'channel','channel_custom_emoji_enabled':False}):
+   entities=monitor.delivery_entities(expected);self.assertEqual([x['type']for x in entities],['bold']);monitor.verify_delivery_entities({'caption_entities':entities},entities)
  def test_generated_body_keeps_italic_quote_and_spoiler(self):
   text,entities=format_message('<b>📰 Заголовок</b>\n'+body_html('_Комментарий_\n\n> Первый шаг\n> Второй шаг\n\n||Панч||'))
   data=text.encode('utf-16-le');spans={e['type']:data[e['offset']*2:(e['offset']+e['length'])*2].decode('utf-16-le')for e in entities if e['type']in('italic','blockquote','spoiler')}

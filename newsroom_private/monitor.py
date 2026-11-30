@@ -163,6 +163,17 @@ def caption(draft):
  if len(text)>1024:raise RuntimeError('caption_too_long')
  return text
 
+def delivery_entities(entities):
+ # Telegram currently strips this bot's premium entities in channel posts.
+ # Preserve all rich text and semantic Unicode emoji; do not report a false failure.
+ if channel_mode()and not e.CONFIG.get('channel_custom_emoji_enabled',False):return [x for x in entities if x['type']!='custom_emoji']
+ return entities
+
+def verify_delivery_entities(message,entities):
+ from .bot_emoji import verify_returned,verify_formatting
+ if any(x['type']=='custom_emoji'for x in entities):verify_returned(message,entities)
+ else:verify_formatting(message,entities)
+
 def send_reserved(state,draft,posts,image_url,*,test=False):
  if image_url is not None and not safe_image(image_url):raise RuntimeError('untrusted_image')
  data=private_data(state)
@@ -186,6 +197,7 @@ def send_reserved(state,draft,posts,image_url,*,test=False):
   from .bot_emoji import format_caption
   text,entities=format_caption(text,urgent=draft.get('priority')=='urgent')
   check_post_style(text,entities)
+  entities=delivery_entities(entities)
  record['image_hash']=hashlib.sha256(image).hexdigest();data['history'].append(record);state.save()
  try:
   if e.CONFIG.get('delivery_backend')=='telegram_user':
@@ -204,7 +216,7 @@ def send_reserved(state,draft,posts,image_url,*,test=False):
    message_id=message['message_id'];record['message_id']=message_id
    if entities is not None:
     from .bot_emoji import verify_returned
-    verify_returned(message,entities);record['custom_emoji_ids']=[x['custom_emoji_id']for x in entities if x['type']=='custom_emoji']
+    verify_delivery_entities(message,entities);record['custom_emoji_ids']=[x['custom_emoji_id']for x in entities if x['type']=='custom_emoji']
  except Exception:
   if record.get('message_id'):
    # Telegram acknowledged delivery; formatting verification cannot undo that fact.

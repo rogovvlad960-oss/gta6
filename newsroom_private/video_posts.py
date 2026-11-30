@@ -71,7 +71,7 @@ def send(m,state,draft,posts,video):
  cid=m.check_destination();prepared=dict(draft)
  if video['rights'].get('credit_required'):
   prepared['body']+='\n\n_Видео: '+video['source_url']+' · '+video['rights'].get('license','условия в источнике')+'._'
- text,entities=format_caption(m.caption(prepared));m.check_post_style(text,entities)
+ text,entities=format_caption(m.caption(prepared));m.check_post_style(text,entities);entities=m.delivery_entities(entities)
  record=m.event_record(draft,posts);record.update(kind='video',destination='channel'if m.channel_mode()else'private',media_sha256=video['sha256'],video_source=video['source_url'],video_rights=video['rights'],test=False)
  if m.channel_mode():
   from .publishing import slot
@@ -85,7 +85,7 @@ def send(m,state,draft,posts,video):
   if not result.get('ok'):record['status']='failed_confirmed';state.save();raise RuntimeError('telegram_video_rejected')
   msg=result['result']
   if not m.expected_delivery_chat(msg.get('chat',{}),cid)or not msg.get('video'):raise RuntimeError('unexpected_video_delivery')
-  record['message_id']=msg['message_id'];verify_returned(msg,entities);m.check_post_style(msg['caption'],msg['caption_entities']);record['custom_emoji_ids']=[x['custom_emoji_id']for x in entities if x['type']=='custom_emoji']
+  record['message_id']=msg['message_id'];m.verify_delivery_entities(msg,entities);m.check_post_style(msg['caption'],msg['caption_entities']);record['custom_emoji_ids']=[x['custom_emoji_id']for x in entities if x['type']=='custom_emoji']
  except Exception:
   if record.get('message_id'):record.update(status='sent',formatting_warning='post_delivery_verification_failed')
   elif record['status']=='pending':record['status']='uncertain'
