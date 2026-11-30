@@ -1,0 +1,27 @@
+name: Privately review a rendered Lester video
+on:
+  workflow_dispatch:
+    inputs:
+      manifest:
+        description: Hash-verified rendered video, caption and observed generation costs
+        type: string
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: lester-review-events
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      GITHUB_TOKEN: ${{ github.token }}
+      REVIEW_MANIFEST: ${{ inputs.manifest }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check -r newsroom_private/requirements.txt
+      - run: python3 -m delivery_tools.approve_external

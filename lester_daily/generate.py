@@ -156,7 +156,11 @@ def free_edit_settings(text,current):
  return settings if found else None
 
 def revise(key):
- s=Store();s.load();d=s.data['drafts'][key];text=d['feedback'][-1]['text'];settings=free_edit_settings(text,d.get('settings',{}))
+ s=Store();s.load();d=s.data['drafts'][key]
+ if d.get('format')=='external_remotion':
+  for cid in s.data['reviewers']:say(cid,'Правки к авторскому монтажу сохранены для редактора. Исходный проект сохранён; автоматического списания и замены шаблоном не было.')
+  return {'revision_needs_editor':True}
+ text=d['feedback'][-1]['text'];settings=free_edit_settings(text,d.get('settings',{}))
  if settings is None:
   for cid in s.data['reviewers']:say(cid,'Эта правка сохранена для редактора: она выходит за настройки текущего монтажного шаблона или требует новой платной озвучки/анимации. Автоматического списания не было.')
   return {'revision_needs_editor':True}
