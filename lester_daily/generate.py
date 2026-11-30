@@ -69,6 +69,7 @@ def normalize_speech(text):
  return '[serious] '+text
 
 def initial():
+ if not CONFIG.get('enabled'):return {'idle':'setup_required_no_paid_generation'}
  day=e.now().astimezone(e.MSK).date().isoformat();key=day.replace('-','');s=Store();s.load();current=s.data['days'].get(day)
  if current and current.get('status')not in('insufficient_funds','editorial_monthly_budget_reached'):return {'already_attempted_today':True,'status':current.get('status')}
  recent=[x for x in s.data['costs']if datetime.fromisoformat(x['at'])>e.now()-timedelta(days=30)]

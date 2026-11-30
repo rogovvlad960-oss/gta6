@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "daily_hour_moscow": 12,
   "daily_cap_usd": 1.5,
   "rolling_30_day_cap_usd": 45,
@@ -13,5 +13,7 @@
   "approval_any_reviewer": true,
   "initial_approval_at": "2026-11-30",
   "estimated_similar_video_usd": 0.95,
-  "publish_as_document": true
+  "publish_as_document": true,
+  "pending_secret_setup": true,
+  "initial_control_sha": "90a7484011f9c8ebbc91d06a96e877290e3020d5"
 }

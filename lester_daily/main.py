@@ -3,7 +3,10 @@ from .control import Store,unpack,say
 
 def main():
  operation=os.environ.get('LESTER_OPERATION','daily')
- if operation=='event':
+ if operation=='bootstrap':
+  from .bootstrap import main as initialize
+  result=initialize()
+ elif operation=='event':
   from .control import handle
   update=unpack(json.loads(base64.b64decode(os.environ['LESTER_EVENT'])));result=handle(update)
   if result.get('revision_requested'):
