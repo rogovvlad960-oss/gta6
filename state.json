@@ -3708,6 +3708,16 @@
         "image_hash": "04e3650fc9f0bdde36e7c44c78ee0358a5cc168e1eb6085161bd193c8a93e2cf",
         "message_id": 40,
         "custom_emoji_ids": []
+      },
+      {
+        "at": "2026-11-30T17:00:43.536102+00:00",
+        "kind": "poll",
+        "status": "pending",
+        "destination": "channel",
+        "event_key": "daily_poll_2026-11-30",
+        "poll_template": "heist",
+        "source_hashes": [],
+        "tokens": []
       }
     ],
     "examined": {
