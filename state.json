@@ -3819,7 +3819,7 @@
       },
       "trigger": "schedule"
     },
-    "last_schedule_slot": "2026-11-30T19:15",
+    "last_schedule_slot": "2026-11-30T19:30",
     "schedule_checks": [
       {
         "at": "2026-11-27T20:20:30.309332+00:00",
