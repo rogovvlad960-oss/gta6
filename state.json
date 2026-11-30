@@ -3682,7 +3682,7 @@
     },
     "policy": "rumors-v3-media-queue",
     "last_check": {
-      "at": "2026-11-30T13:23:41.823469+00:00",
+      "at": "2026-11-30T13:30:42.843164+00:00",
       "result": {
         "idle": "normal_cooldown",
         "dated_posts": 12,
