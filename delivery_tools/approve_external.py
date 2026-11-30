@@ -4,7 +4,7 @@ from urllib.parse import urlparse
 from newsroom_private import engine as e,monitor as m
 from newsroom_private.bot_emoji import verify_returned
 from delivery_tools.review_file import prepare_review_caption
-from lester_daily.control import Store,buttons,say
+from lester_daily.control import Store,buttons,say,disable_buttons
 
 def main():
  q=json.loads(os.environ['REVIEW_MANIFEST']);u=urlparse(q['url'])
@@ -23,8 +23,15 @@ def main():
  parts.extend([(f'--{b}\r\nContent-Disposition: form-data; name="document"; filename="{q["filename"]}"\r\nContent-Type: application/octet-stream\r\n\r\n').encode(),blob,f'\r\n--{b}--\r\n'.encode()]);r=json.loads(e.request('https://api.telegram.org/bot'+os.environ['TELEGRAM_BOT_TOKEN']+'/sendDocument',b''.join(parts),{'Content-Type':'multipart/form-data; boundary='+b}))
  if not r.get('ok'):raise RuntimeError('telegram_rejected')
  a=r['result'];assert a['chat']['id']==owner and a['chat']['type']=='private'and a['document']['file_size']==len(blob)and 'video'not in a;verify_returned(a,entities)
- d['file_id']=a['document']['file_id'];d['messages']=[{'chat_id':owner,'message_id':a['message_id']}];s.data['drafts'][key]=d;s.data['costs'].append({'day':q['day'],'at':e.stamp(),'usd':q['spent_usd'],'draft':key});s.save()
- report=f"На этот ролик: ${q['spent_usd']:.2f}\nБаланс HeyGen после генерации: ${q['balance_usd']:.2f}\nПримерно {int(q['balance_usd']/q['spent_usd'])} похожий ролик при цене ${q['spent_usd']:.2f}. Это оценка, стоимость зависит от длительности.\nПубликация только кнопкой «Выложить»."
+ d['file_id']=a['document']['file_id'];d['messages']=[{'chat_id':owner,'message_id':a['message_id']}];s.data['drafts'][key]=d
+ if q['spent_usd']>0:s.data['costs'].append({'day':q['day'],'at':e.stamp(),'usd':q['spent_usd'],'draft':key})
+ previous=s.data['drafts'].get(q.get('supersedes',''))
+ if previous and previous['id']!=key and previous['status']in('review','revision_requested'):
+  previous['status']='superseded';previous['superseded_by']=key;s.save();disable_buttons(previous)
+ s.save()
+ reference=float(q.get('reference_generation_cost_usd',q['spent_usd']));count=int(q['balance_usd']/reference)if reference>0 else 0
+ cost_line=(f"Правка монтажа: ${q['spent_usd']:.2f}\nИсходная генерация: ${reference:.2f}"if q['spent_usd']==0 else f"На этот ролик: ${q['spent_usd']:.2f}")
+ report=cost_line+f"\nБаланс HeyGen: ${q['balance_usd']:.2f}\nПримерно {count} похожий ролик при цене ${reference:.2f}. Это оценка, стоимость зависит от длительности.\nПубликация только кнопкой «Выложить»."
  say(owner,report)
  for cid in s.data['reviewers']:
   if cid==owner:continue
