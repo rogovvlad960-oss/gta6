@@ -393,6 +393,10 @@
     {
       "at": "2026-11-30T08:45:59.702636+00:00",
       "code": "missing_primary_source"
+    },
+    {
+      "at": "2026-11-30T09:31:00.942738+00:00",
+      "code": "unknown_evidence_reference"
     }
   ],
   "spend": {
