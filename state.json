@@ -3598,7 +3598,9 @@
       "3c68911bc0f824005e8685f5d65be20f043257794736272422ccaf4d0a890030": "2026-11-20T18:30:02+00:00",
       "47ee526decb6cf4c361d91b55e6c71467ab712f0816c606d98da58461022902b": "2026-11-21T09:32:54+00:00",
       "11fe8cae1d0b87a049d1cc870ef543a35667cd70be42c01cacdf086ffc4314f1": "2026-11-26T17:49:11+00:00",
-      "1479d7fccf7049e7a181f8c91b7b09ccb4cb71e8c6882f170b39cef8ee7dea0c": "2026-11-26T17:31:01+00:00"
+      "1479d7fccf7049e7a181f8c91b7b09ccb4cb71e8c6882f170b39cef8ee7dea0c": "2026-11-26T17:31:01+00:00",
+      "e62e1ba85448d7dcb42234ee2f3c3fa9c6377b727f200a41ba8c14fb52ec3669": "2026-11-30T11:41:13+00:00",
+      "82e9ce70bab1f3f116ed289c71c6587f34a26277d0d8a6d0d7e931a3dee81661": "2026-11-30T10:31:28+00:00"
     },
     "attempts": {
       "2026-11-18": 9,
@@ -4357,24 +4359,17 @@
         "until": "2026-11-30T13:30:46.133263+00:00",
         "reason": "no_supported_fresh_story"
       },
-      "82e9ce70bab1f3f116ed289c71c6587f34a26277d0d8a6d0d7e931a3dee81661": {
-        "until": "2026-11-30T12:45:44.836857+00:00",
-        "reason": "no_supported_fresh_story"
-      },
-      "e62e1ba85448d7dcb42234ee2f3c3fa9c6377b727f200a41ba8c14fb52ec3669": {
-        "until": "2026-11-30T12:45:44.836857+00:00",
-        "reason": "no_supported_fresh_story"
-      },
       "fee26e0e3d4468ec04cf3e0523d9a2a12d79ef39e78c4dd2bdd11e83457569cd": {
         "until": "2026-11-30T13:00:45.211447+00:00",
         "reason": "no_supported_fresh_story"
       }
     },
     "last_selection": {
-      "at": "2026-11-26T21:16:04.638606+00:00",
+      "at": "2026-11-30T12:52:33.386212+00:00",
       "reason": "sent",
       "source_ids": [
-        "GTAVIStar/1081"
+        "GTAVIStar/1093",
+        "gta6deluxe/2530"
       ]
     },
     "video_review_queue": {}
