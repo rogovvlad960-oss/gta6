@@ -4228,7 +4228,7 @@
       },
       {
         "at": "2026-12-01T15:01:24.721229+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_slylka_na_slivy_v_igre_2026",
         "source_hashes": [
           "753dabfa2b8b731ed7d0fba710f5e17fe63e75959528056d0c8c543825ee2b65"
@@ -4328,7 +4328,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "4718f6faf521fd5bf541d7e5a51b2178d4ccc7e76f0e9a8e6ec5998cf82166f6"
+        "image_hash": "4718f6faf521fd5bf541d7e5a51b2178d4ccc7e76f0e9a8e6ec5998cf82166f6",
+        "message_id": 46,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
