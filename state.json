@@ -4099,7 +4099,7 @@
       },
       {
         "at": "2026-12-01T13:01:24.331881+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_dlc_2026",
         "source_hashes": [
           "badfe6d6dbe50c7b17d0ce4b795729760bc19b87d560b3a0361a446e1ebb255f"
@@ -4218,7 +4218,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "2689ce596855e1dc05e844e55481b5c483c25f87f90b07597aa5fa7b6db43e47"
+        "image_hash": "2689ce596855e1dc05e844e55481b5c483c25f87f90b07597aa5fa7b6db43e47",
+        "message_id": 45,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
