@@ -4520,7 +4520,13 @@
         "gta6deluxe/2532"
       ]
     },
-    "video_review_queue": {}
+    "video_review_queue": {
+      "GTAVIStar/1106": {
+        "source_url": "https://t.me/GTAVIStar/1106",
+        "reason": "reuse_permission_unknown",
+        "found_at": "2026-12-01T07:01:11.033435+00:00"
+      }
+    }
   },
   "review_file_deliveries": {
     "e2a93144b0d00a32a7ab912fc9d671ac7215fde713a5337df6c0c5c1e72d4275": {
