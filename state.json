@@ -3732,7 +3732,7 @@
       },
       {
         "at": "2026-12-01T07:01:18.833558+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "secret_vault_radio_activation_2026",
         "source_hashes": [
           "2df4c69043452afe725530ee445dbd53c4b753af0fc3ca1f5de0547d2bf2f801"
@@ -3835,7 +3835,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "8bb30a8df2dd24c2a6f8b6dda8203629401f263c7cc4d76e3514e638056483d0"
+        "image_hash": "8bb30a8df2dd24c2a6f8b6dda8203629401f263c7cc4d76e3514e638056483d0",
+        "message_id": 42,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
