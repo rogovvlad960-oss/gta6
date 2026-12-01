@@ -3975,6 +3975,121 @@
         "image_hash": "dcce0c720ed692021ea6961d24ec36a16aed450c82fd9c6002818ea48389668d",
         "message_id": 43,
         "custom_emoji_ids": []
+      },
+      {
+        "at": "2026-12-01T11:16:20.883654+00:00",
+        "status": "pending",
+        "event_key": "gta6_pc_60fps_rumor_2026_12",
+        "source_hashes": [
+          "c11875d0f776814206964776693d7e533c373839145733174c0c2a12b8157e23"
+        ],
+        "tokens": [
+          "00a8b6b45a4c868b95cb9c54281766afb9d02735f19f4d641355d7c4fc679a52",
+          "02d2ddcb852f05c2182e98536ae158aa9b96b7a7e63f0c1b6d94f73dcfcfea3c",
+          "094b6b7c67cba9490eb75fbb4283ab380031a440a9c9c980999ef462a144d9ef",
+          "0c3e69594e55e045dcf6c669e6a5d2e54fd51539d4457b6983eb0aa7cf008936",
+          "0e2f88f5c4f4684bc7b46772d6df08c38d33ef6b7e003901bc4cb8288365a350",
+          "0f7519774060de4c7e9b2ee952d9e1fee679ec194dca297204ed8e9bf85b59f3",
+          "10c769b62b8c85465de7befaf4cfc2f8a4fdbbf7d498dc430c79323e8b93a23c",
+          "168d3c4c887c17c5244142945a5062f0f5c8dff84292a9aaabe057a2f955cfc7",
+          "18c02d71db3492b76b15c5be96fbf348cbb32b4b6d82bb3a705efad1dfa3719a",
+          "18dfc3a95ade271619f69ea6857698dfd3ad48ecc1e67adcac673f2f65edd388",
+          "1a58243a838b7467e34322562c8c78266adbda186e3cc2815654d3ea333d86e8",
+          "29555c0cfffd6664b665436f8197d22e91587f8cdab38d22d0354a87f09c2f5a",
+          "2a906c232fa25d58f68d66e6ac134f0d6f3d01f211dc4d86d5cca7ec76c48587",
+          "2f2c3f2261fc0abfea29b93ffa5f76612095733e7fc9e591f3979477125814d3",
+          "32302fdb7e8ef6e41f3d43475e6d1c12fe910292376a91ac1ba3023d86a9e16b",
+          "39502482b200e12970deb169ec316f06abca825f369e84b1d866d6945f65ae58",
+          "3a6d3441b09dd244a33ff2071f3228817ae2e910d3720ca655c1e30ebab33e0e",
+          "3ba93af2a90b3df7d36eb5628ab1fb677af378d94e1445800d25ede7dbaef003",
+          "4bd1c53896db3be2cd1c5c052ebf7b907d4c4dba049f16871c3c175e435ad66f",
+          "4df03fed9238e60ad07d3b68bf1ab80df580486a31296851fd4bc2facb7fd94b",
+          "500ba99950621371f8ca065e55a8ca1df1c884d78006c389e06884abbc46c6de",
+          "521597fae925f5e5c53308baa5e0d2220f105b328e5cbcf059a0a5a9c216e93b",
+          "5551e112090785a5c116e4dc8751e5731d82cb237a53513f651baf23f9652aa3",
+          "5d9311f16a01c2e826f97cb873c4687cc0b6c09b64c890e24c79cafe3d87ca4c",
+          "600ec17bf72b08c7e38e926afb2199eeb8f41ac652508c3c07b60aa361997442",
+          "60f255e5369e7a9f8a200d0d852500a142e64c141448bd1461f23bf7b32edbc3",
+          "68cb2a920f6717cb4a96815b15554bac6d2762c2ef4eb1b48ac3fa23cd3b8a96",
+          "6a54c28c4816a9ddb1eb4162c59eda85d43cda8d7bb8e31b5ca05bb5c8272cbc",
+          "6e1551f7f849347f05a46ef2d2144ee6863800367270b4ec153d1b325f6e484a",
+          "7028e8199232abd3113e4b8dbc1ee6d126ad349dcff5e6f70914cf30b0d0a62f",
+          "72f8a65de22babc6f9b3ac0a27049d3c4b9503e1c8368813fb9db611cf47f4df",
+          "761bd8607709807ebbff909e1f78b0208b67559e5dfd05c137bc1e0ac3ebfceb",
+          "7739b912577a0358fc758308b76fe2f82506f8d2ef0d824b63564b12fe9f21f7",
+          "789b03f609bc4f62eb8f763f4629f9cbdc08b4bc8f8bfcb7c43ca326357b5899",
+          "7d3be37c6122cc85433e7d2f6e8c9eb75f3fc4a16e8c2f59b91c0a969ace0b0b",
+          "830eed61dc81b1430780dec61e1ced6b723d525085bdedadc704ade3b5d34e0f",
+          "85784338a10ee457aed1066c24c7cbe5d04397066383def522ff2285920f4150",
+          "887cdfb6cf1fe9edf5b41f1b9cbe8445ad84e80e5749a2ad40a13a7ad8709ef9",
+          "88f3c0c88c4adfa42f365dfd39ce703b8590948f600528a21ebdad1e6ed92a50",
+          "950b2aaafa67f036a0a12317ec0fa2e9200500f0713f4293a608e6f28dc69479",
+          "96ac193bdc8d66488fb503cfdbfcaf25ecd931243637fb61d74fd53e67546519",
+          "9eca19fafd35ec32bd2f898c9990f4d3b7f0ed5d7c10c2e41349fffc9178e686",
+          "a28546143e0a7e2fc5b4dd4b394be7bc80efa1434fcc6a93060bfcf7a62a255d",
+          "a3e54e628f56cfcf5743cd4e7deb1d763d917013b6fb88a3ea06caeb3efc5991",
+          "a9efac9002aecc55a65b6022f1bd6745cd48671c8df47c774528e35aa1dec0e5",
+          "aa252391af1b6be0419a35bc42356a9f8d3b84fece3596c98261369b93d499f1",
+          "b4af0ce241d19bb1244bf64751cdaf4731a6e04b3a247b03cdea23f73f96de59",
+          "b5df424c143f3b5a965b9fa3a2e2fe24d243bac32b632cd60be0d8eca0a7242c",
+          "b773822426aa1b534e7284485788034f78ab51ab954981648186697a764b63ff",
+          "b8f73a7f17421be08e691d37c84545399e5510bb404eaf5aeaade28f6c6bc0fc",
+          "b9531d5b55fb79e3a9394aea767f935063d048d6033a35c7fa89e83b75b775bd",
+          "ba9ecb1d4f07461e9df9e011c2025594022a9cc955e5855b0e24d98051ba069f",
+          "babe502ff32c2265158c05e39e431bf4115976f2e239e5c9466568fc7bb20690",
+          "bb9b270bc30868d4152bc23bd097db665b559d9c2507a30be7f3c528d658c43d",
+          "bc4a95ce210ec54532fd1f479fc66e5160fcd7d719c1fadd8e149af0d4156251",
+          "c202339b2fe06f610791171b197201e169fb51d24a44be1ccbf8d9889df6014b",
+          "c4c487f3550bbb5a7a366ff7ae5a98bb5564caa01945466eb551bb3b64fb219d",
+          "c71429c9179753b0bb484747cbb3d020c3f62d3ec48125c737ca805d0d12b99a",
+          "c894185f7720de433724316bcf294da1452017cfe3ab19dfd4f93e4a5bb94152",
+          "cabf07d26d58111f57b81e2d6c1fa4b0a9e24e94fcb0b85c721e551e0b4980d1",
+          "cf18cc82d007fa38011a93cbd312b87267d6f27ebee834eb6ba56778bba260ac",
+          "d6d20224806bfd171a2d46f6b5e62d5ee69875d096cf073ad499989ac1739052",
+          "deaa9bb14caf0aff92813b52b3584459e8a4bcc577b7a9fb3e41ab5278f41cdb",
+          "e79c22ccc64d61f8be71a1ef928cced9d058d947467888e33f5f5df6c005336e",
+          "f4274d0d0199c9f80d6b60aa8a5ab14dd9244e977a03dac445907201f352ed28",
+          "f78f2fb82c94ba401fa14ab1336d6a5e7ec101bde875beccd442e3e998c20a8b",
+          "f8a4ec691cac35a50bd2680e4cb73d99e20ad201a864c62f53153e5375ee043b",
+          "f8f48e7d71f55f1f8190a0b9973163f3facc7ce169c672c87ae6694e0be49f5f",
+          "fa41cd6d6a27b5fa0d550ae130738354dfcf017660ba66efc040b2461a16d34d",
+          "fcc2f530114b48dd4af9f65450a51a8145aeb805e98ad81685ff9d9e54a56b77"
+        ],
+        "evidence": [
+          {
+            "url": "https://t.me/gta6deluxe/2552",
+            "quote_sha256": "b66cb8da655658a817c966c9073715e83f28f9f71c4e19588d948ff6db38e8ef"
+          },
+          {
+            "url": "https://t.me/gta6deluxe/2552",
+            "quote_sha256": "8d5412fae0f5043dfb515488494d0f804f7e69aedb51fbd7bc8daaf5ba242fc6"
+          }
+        ],
+        "test": false,
+        "destination": "channel",
+        "publication_slot": "2026-12-01T14:00:00+03:00",
+        "image_branding": {
+          "style": "lesterdossier-editorial-v1",
+          "source_sha256": "fc5405788c1dd7d3324f69ba0a8bc40ec3e4debe14879ee5c241ed39e88eb825",
+          "output_sha256": "dbc5dffdc0a8d3f7d0c70277d3021127854762605abc4e91c53027f240bce2c1",
+          "source_size": [
+            800,
+            800
+          ],
+          "output_size": [
+            1600,
+            1400
+          ],
+          "source_fully_visible": true,
+          "source_rect": [
+            339,
+            318,
+            1261,
+            1240
+          ],
+          "recomposed": true
+        },
+        "image_hash": "dbc5dffdc0a8d3f7d0c70277d3021127854762605abc4e91c53027f240bce2c1"
       }
     ],
     "examined": {
