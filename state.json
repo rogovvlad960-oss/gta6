@@ -449,6 +449,10 @@
     {
       "at": "2026-11-30T12:31:07.660249+00:00",
       "code": "missing_primary_source"
+    },
+    {
+      "at": "2026-12-01T06:01:05.264315+00:00",
+      "code": "unlabeled_uncertainty"
     }
   ],
   "spend": {
