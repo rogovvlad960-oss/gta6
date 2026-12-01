@@ -3729,6 +3729,113 @@
         "tokens": [],
         "message_id": 41,
         "poll_id": "5219733407629580341"
+      },
+      {
+        "at": "2026-12-01T07:01:18.833558+00:00",
+        "status": "pending",
+        "event_key": "secret_vault_radio_activation_2026",
+        "source_hashes": [
+          "2df4c69043452afe725530ee445dbd53c4b753af0fc3ca1f5de0547d2bf2f801"
+        ],
+        "tokens": [
+          "0097fefe6eca2db92c7f3ccc9ff9c30e4655cef94d33b763a03002e5c6c1b8bd",
+          "00a1d40bb304e08ed9a416332cbe5572e1b7ba660e7a28c758d5f1e6a6a70a25",
+          "032ea185e287d4ecce3a5c77bcb02c4b11dc0926771054253ca40e10a8a0b3e1",
+          "09ee6b49e0eef360fafdc577c916942b5e6a2a63cf8febd253d73c0d109835c2",
+          "0ec46bb19947117ff981a666e48ca531e3766de3e61bfcf619f51c652a023028",
+          "12fdaab04a9baa518332f7f1671d58c76e728f772c054bc1bace1f6d151aef4c",
+          "1556bfb27d00ff3dbadf390771e4a40f5be6966bbe81d12282388d00179e6c9f",
+          "174a2bced032a5665e4d57454c7bfcd30117418686e503be2b9fe4279ed963a6",
+          "21a44fce42d4363d1c53d61f17c39f45f2dbd4352fb0fd021813155d464037fd",
+          "29555c0cfffd6664b665436f8197d22e91587f8cdab38d22d0354a87f09c2f5a",
+          "2993e4266a08f4a75e936b5fba8b2b98c3ef0dbed39bdba4cf75440d80220654",
+          "3084719aee89b55a8d85423fcc340d90ce735b3531bded1ab5cc29446b848118",
+          "336ea55c2b96cf8170fcb76d618e96b42b69a3207eb0e4efd5314878cf2865a8",
+          "3d08f5944c8e42d27561e3577d284033fa5fe91ef7c9b5a646be51e9a57736bb",
+          "3e75c930c7d067a8705d9b183d5f9e866f9a8ce9ca34eb9c7d221e047b8344c2",
+          "438db51472b2616792c160d0cba47d1c5850e42ac4c8e41376076bd2c1a79d91",
+          "48a06ac1cdbe18a4ebdf8c8dbcc31879dd61723a2faf71c834d267fd05a523b3",
+          "493e15a2956f80fdd390abcf443ff51bdd7c8c9d85c5be82aadcc2027cf6292f",
+          "4d78cbc5355f182b1ceeb0aa7eb35a323f09aae09a09dc574ef0dce270f28b31",
+          "5087ae470695525c2116939e462c9bbd3ab522ae4eb3f46a0878bfb8bfc49985",
+          "53eaab091c36a4162030a31911b4ae11a9393dc5c77eaadbc1bc7641c3d29489",
+          "53eb17c6b3a2cf7086f60a1630d2f7036ad34744b1f19284ae7237c3b4f74093",
+          "57faa7820b41eefb966524acb82f372733bfa993d3e88eecf39fe82253f3f1d0",
+          "614b887106a7a9f821b62b764b842f302c93fec2177f33f9784f15345d3527bd",
+          "630dbe3f53a2c998b4f974a1111328182f9e869b1f6739e84f775089357b89e5",
+          "672ee77926f3c20490410fbf050e8211ac55948e60e639d611e845cff30ddd9d",
+          "69e390120c90f705a6ef7ac0196e4ac79823a4886d29f2006ac767792ab9e01a",
+          "709736736e30e7b7e56399517f4d77cc12528c1af47e1c18cc6553739e208fed",
+          "7a82e662c2ef578836767cc3c52f131375e111d634ae2fa82830f75e20b90305",
+          "7b1c97ac3f8abbfd5ce5879558d0609fa70797e55db859dd6b923c48e0fd875e",
+          "814687eb4e350053dde8a1a4cc40ce02a76cbb826aed3148841d22c24f661b55",
+          "81c8eab9f0747a88d4ff3f3f904284b1a828d155f949457b92c9642aa063116f",
+          "8338ca8f3b5f8937b9478d00cb17a1cd72822f260b101d57aa23e3a3b9d00819",
+          "87c215c814b7ccaf31d4c694e2a210f5d153d5f723f90092304a93e5b7c51d7e",
+          "8f123000a57c36834fd9ddc5deeccd42fd2ec67d8f2768a6dd07155950212efb",
+          "954191ef63f75925944b4726274ed02491af3de5e6b3d41a774bfb27dd18cee1",
+          "985f1c3d977875d1c93b7387da5c8493393a12c3b9e6994dc786af0524059558",
+          "9b38dbb32fe7b44f4a4ef0bdf8ba275d8de85c3a7c09116043866fb42a564cfc",
+          "9c8594ce9c1fd91533af06e547ca8dfb9e6010c84e10b5ed6ba26cc6d907958f",
+          "9d80a4a8323a75d6c223a26beda653d8af82a69c3f6205c517e75e04e813178d",
+          "9f6ce49c03b47be560d54a0cdf01332fddd1565bec9f2062ff97a1e390b0ca0a",
+          "a23702709d0db380d742085c4951cec271759e8348ec46bf10e52db7ce020f33",
+          "a82082faade7e31211325c98deebb0cc6f5cff619effda6e91b228e267812103",
+          "abf58aad91462bb9014e41cee460543678758b90eed50051a9ae2ed4071df564",
+          "b1972ab4fd740e4c57fe33cf168a39d21a60bf2f0415d8f85b713451aea659d3",
+          "b28fd5c9a017ea0a0bbfac95ac0e442c940c9fbc10f49f52355a96cc58744a53",
+          "b295162ccd7483bcf4f715b22b84d053efb490c5fd1beb6799751456d37c1ad1",
+          "b3db64debdf2314ca21d51a2cc3bc6ccd5d77e9541e90874d22649461f45be99",
+          "b7778195b82fc5163c92bbfd3bc23e20f196e19efddeb13fb95eb16270cfdb6e",
+          "b7f59beedc8230add6bd2b6ed6bb9ce21a3a33fc308fe111158b339e27576a81",
+          "b80d557031f00acdacf1b0bab32fe7f17b6ee6f400bed2fce63f8ee429dc0d50",
+          "b8f73a7f17421be08e691d37c84545399e5510bb404eaf5aeaade28f6c6bc0fc",
+          "b9531d5b55fb79e3a9394aea767f935063d048d6033a35c7fa89e83b75b775bd",
+          "bbee44399c8649e4e43a0599ab17b18a5d5cf37e59bb0e1d6435c0ac6bd8bdc1",
+          "c857a1cba8a486fcec4f426f22af471d86a6f11702e32b3ba83e46711adfcaa7",
+          "c8b4dd43950ad9581995b7f1a6bc5823c17fee78b8c3d30baf8f4424f9d44827",
+          "c9972466593d2cb406c41d2f0ae2c97bce80289f83008ae8ff2f3e997960d21c",
+          "d249e761c7cb4ba7bb717b10a7729c5cb27dcfdcc97d9a6bca160108f83817ec",
+          "d5c06dd7201b3e549f8b15300fbf9f8fb1f73aeaea745252a68a35dbb02466ea",
+          "d9926d76a5be776e7a14e613a7330ff885718fa39999a9b713b5e9890eb2c801",
+          "e5c3361469f8ebb5ccf1aaf9411287e695489120cae10282fe246b00745be832",
+          "e8a9ad0bbe1f9e60fd5c2c484af4d403b21b64b172743e54df6436c5f6cd5fe5",
+          "ea8fc6517d5d885a0150d9421619f6a8280472ae4390d2c61562ff66b4910c6c",
+          "f39c56fd3a874f5b746d35228271c1a2075896cee87035afb0a5d69ccffbadea",
+          "f5fe070b226b28bd2a2f2402c870366e8cd4eff88ef8fda7695ba27bd50f2872",
+          "fcbb5bcc4e5ab6eb3fb255c8819c8b17ea7214b8ffe8991fa81c7a65a860b5e8"
+        ],
+        "evidence": [
+          {
+            "url": "https://t.me/GTAVIStar/1106",
+            "quote_sha256": "24a48e0dccc1ca0437023e9e063cdf32302d8566c87d56f56769fe79a7e622fc"
+          }
+        ],
+        "test": false,
+        "destination": "channel",
+        "publication_slot": "2026-12-01T09:00:00+03:00",
+        "image_branding": {
+          "style": "lesterdossier-editorial-v1",
+          "source_sha256": "18946c5478fd063d88d9fc272ea81ad497b06855b46e1d57031d6d47686e0785",
+          "output_sha256": "8bb30a8df2dd24c2a6f8b6dda8203629401f263c7cc4d76e3514e638056483d0",
+          "source_size": [
+            320,
+            320
+          ],
+          "output_size": [
+            1600,
+            1400
+          ],
+          "source_fully_visible": true,
+          "source_rect": [
+            339,
+            318,
+            1261,
+            1240
+          ],
+          "recomposed": true
+        },
+        "image_hash": "8bb30a8df2dd24c2a6f8b6dda8203629401f263c7cc4d76e3514e638056483d0"
       }
     ],
     "examined": {
