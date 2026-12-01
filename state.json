@@ -4335,12 +4335,14 @@
       {
         "at": "2026-12-01T17:00:44.564087+00:00",
         "kind": "poll",
-        "status": "pending",
+        "status": "sent",
         "destination": "channel",
         "event_key": "daily_poll_2026-12-01",
         "poll_template": "route",
         "source_hashes": [],
-        "tokens": []
+        "tokens": [],
+        "message_id": 47,
+        "poll_id": "5221990962699441779"
       }
     ],
     "examined": {
