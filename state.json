@@ -481,6 +481,10 @@
     {
       "at": "2026-12-01T19:01:10.458011+00:00",
       "code": "unlabeled_uncertainty"
+    },
+    {
+      "at": "2026-12-01T19:01:22.057918+00:00",
+      "code": "public_source_reference_forbidden"
     }
   ],
   "spend": {
