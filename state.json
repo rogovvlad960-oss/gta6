@@ -4961,20 +4961,8 @@
     ],
     "previous_examined_count": 69,
     "deferred": {
-      "04fd97d450870846ea3ea78f684a67715f652d7c0e328cf778ba8edb1ebc9166": {
-        "until": "2026-11-29T13:45:50.575977+00:00",
-        "reason": "no_supported_fresh_story"
-      },
-      "e48c9d9cd1bca5e416c5718f3aa82795d3bbf5ea32cd10b3d0e0ee35119ad379": {
-        "until": "2026-11-29T13:45:50.575977+00:00",
-        "reason": "no_supported_fresh_story"
-      },
       "7f333f03c0a41168410d627d445c7d0c76aabfccdbd65ac7cb33c0cd617cba1d": {
         "until": "2026-11-30T08:15:42.204983+00:00",
-        "reason": "no_supported_fresh_story"
-      },
-      "70417b9878d5560efecc25926537426b8a05ed5b60825ec287a6663a7c42893d": {
-        "until": "2026-11-29T13:45:50.575977+00:00",
         "reason": "no_supported_fresh_story"
       },
       "fe62727a74137295c1e1c8b2d7822ceeb616fc2ebe96575cb80108f6b270742d": {
@@ -5038,15 +5026,15 @@
         "reason": "no_supported_fresh_story"
       },
       "e3992a69831042a5b802a9cce261ffbd3aed9d455d6711b1efad7e84adebc805": {
-        "until": "2026-12-01T14:00:44.704487+00:00",
+        "until": "2026-12-01T16:00:44.932214+00:00",
         "reason": "no_supported_fresh_story"
       },
       "469213275bc310df270d485c352df8c14d6be867f1361fe63c375322be271a6e": {
-        "until": "2026-12-01T14:00:44.704487+00:00",
+        "until": "2026-12-01T16:00:44.932214+00:00",
         "reason": "no_supported_fresh_story"
       },
       "b2dd3fe064cc4269121c1e92d2ba923616ac6db1efc2ed2d4f64e8d958acb645": {
-        "until": "2026-12-01T14:00:44.704487+00:00",
+        "until": "2026-12-01T16:00:44.932214+00:00",
         "reason": "no_supported_fresh_story"
       },
       "f7e1a62b354ddbbe2c5feadbc9fea90754724da25498a277907b2c0a63ccd840": {
@@ -5058,7 +5046,7 @@
         "reason": "no_supported_fresh_story"
       },
       "51803fd523f8e7c7db48407fc9234daa2b5867660b4cf475dc11ef16685988cc": {
-        "until": "2026-12-01T14:00:44.704487+00:00",
+        "until": "2026-12-01T16:00:44.932214+00:00",
         "reason": "no_supported_fresh_story"
       },
       "753dabfa2b8b731ed7d0fba710f5e17fe63e75959528056d0c8c543825ee2b65": {
@@ -5066,7 +5054,11 @@
         "reason": "no_supported_fresh_story"
       },
       "29c7423ae2ee54e71c5fcd3ba4d3fe306785599dc6f16dd3dbfd62972d86fd92": {
-        "until": "2026-12-01T14:00:44.704487+00:00",
+        "until": "2026-12-01T16:00:44.932214+00:00",
+        "reason": "no_supported_fresh_story"
+      },
+      "1a959d3f4d359ef1b7041034d40b9b897f697937395e3f41613671d500d92112": {
+        "until": "2026-12-01T16:00:44.932214+00:00",
         "reason": "no_supported_fresh_story"
       }
     },
