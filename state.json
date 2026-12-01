@@ -3845,7 +3845,7 @@
       },
       {
         "at": "2026-12-01T08:16:23.066763+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gtavi_style_finder_2026",
         "source_hashes": [
           "34c98755dd52fa79cbac7742807e4b4a0e3fe38d06c5cd260e19ffb6b7f93d01"
@@ -3964,7 +3964,9 @@
           "recomposed": true,
           "body_text_on_image": false
         },
-        "image_hash": "dcce0c720ed692021ea6961d24ec36a16aed450c82fd9c6002818ea48389668d"
+        "image_hash": "dcce0c720ed692021ea6961d24ec36a16aed450c82fd9c6002818ea48389668d",
+        "message_id": 43,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
