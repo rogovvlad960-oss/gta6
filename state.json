@@ -3978,7 +3978,7 @@
       },
       {
         "at": "2026-12-01T11:16:20.883654+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_pc_60fps_rumor_2026_12",
         "source_hashes": [
           "c11875d0f776814206964776693d7e533c373839145733174c0c2a12b8157e23"
@@ -4089,7 +4089,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "dbc5dffdc0a8d3f7d0c70277d3021127854762605abc4e91c53027f240bce2c1"
+        "image_hash": "dbc5dffdc0a8d3f7d0c70277d3021127854762605abc4e91c53027f240bce2c1",
+        "message_id": 44,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
