@@ -5623,11 +5623,11 @@
         "reason": "no_supported_fresh_story"
       },
       "f7e1a62b354ddbbe2c5feadbc9fea90754724da25498a277907b2c0a63ccd840": {
-        "until": "2026-12-01T20:00:46.846211+00:00",
+        "until": "2026-12-02T14:00:46.710112+00:00",
         "reason": "no_supported_fresh_story"
       },
       "d1c8e883cce072fce0df27b31d9bd50bfb629f6f4e3dddd98db639655e6d93d9": {
-        "until": "2026-12-01T20:00:46.846211+00:00",
+        "until": "2026-12-02T14:00:46.710112+00:00",
         "reason": "no_supported_fresh_story"
       },
       "51803fd523f8e7c7db48407fc9234daa2b5867660b4cf475dc11ef16685988cc": {
@@ -5635,11 +5635,11 @@
         "reason": "no_supported_fresh_story"
       },
       "29c7423ae2ee54e71c5fcd3ba4d3fe306785599dc6f16dd3dbfd62972d86fd92": {
-        "until": "2026-12-01T20:00:46.846211+00:00",
+        "until": "2026-12-02T14:00:46.710112+00:00",
         "reason": "no_supported_fresh_story"
       },
       "1a959d3f4d359ef1b7041034d40b9b897f697937395e3f41613671d500d92112": {
-        "until": "2026-12-01T20:00:46.846211+00:00",
+        "until": "2026-12-02T14:00:46.710112+00:00",
         "reason": "no_supported_fresh_story"
       },
       "0a6ae14f66319f7633919434d504e7a23013f2923e5dbb2a48cf70904a14440f": {
@@ -5663,6 +5663,14 @@
         "reason": "no_supported_fresh_story"
       },
       "5df0df0ffbfe23d2f3b654936ca7c006bb30ffa8e7eba7865db6bc9ba438dad1": {
+        "until": "2026-12-02T14:00:46.710112+00:00",
+        "reason": "no_supported_fresh_story"
+      },
+      "7bf5fb0876c8e8525ac7667ca181c098e28c07087324303ec05798589832fc8a": {
+        "until": "2026-12-02T14:00:46.710112+00:00",
+        "reason": "no_supported_fresh_story"
+      },
+      "837c72604f58681cdfec481df8dce0d1eb6ab647a31b03e10d4d8a32f6503ee3": {
         "until": "2026-12-02T14:00:46.710112+00:00",
         "reason": "no_supported_fresh_story"
       }
