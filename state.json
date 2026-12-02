@@ -4724,7 +4724,7 @@
       },
       {
         "at": "2026-12-02T11:01:39.016139+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "initials_carve_lichos_gta6",
         "source_hashes": [
           "d28990baf9734ccbcc6c7b60e10ad1762522ad38bffa2b55024ef792bd93dcff"
@@ -4833,7 +4833,9 @@
           "recomposed": true,
           "body_text_on_image": false
         },
-        "image_hash": "097508e9065ae3f7bf9c01ad3916186bc6208e0fad6767e6b1fbe7b817532b7d"
+        "image_hash": "097508e9065ae3f7bf9c01ad3916186bc6208e0fad6767e6b1fbe7b817532b7d",
+        "message_id": 52,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
