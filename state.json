@@ -5087,6 +5087,16 @@
         "image_hash": "d85190776d33cc180f5bdd9efbaaa1b2b3dfd8ed1804a6c475dc487f5cff3a8b",
         "message_id": 54,
         "custom_emoji_ids": []
+      },
+      {
+        "at": "2026-12-02T17:30:44.901213+00:00",
+        "kind": "poll",
+        "status": "pending",
+        "destination": "channel",
+        "event_key": "daily_poll_2026-12-02",
+        "poll_template": "playstyle",
+        "source_hashes": [],
+        "tokens": []
       }
     ],
     "examined": {
