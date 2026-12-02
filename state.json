@@ -4975,7 +4975,7 @@
       },
       {
         "at": "2026-12-02T16:01:33.854607+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_pc_release_hint_2027",
         "source_hashes": [
           "29c7423ae2ee54e71c5fcd3ba4d3fe306785599dc6f16dd3dbfd62972d86fd92"
@@ -5084,7 +5084,9 @@
           "recomposed": true,
           "body_text_on_image": false
         },
-        "image_hash": "d85190776d33cc180f5bdd9efbaaa1b2b3dfd8ed1804a6c475dc487f5cff3a8b"
+        "image_hash": "d85190776d33cc180f5bdd9efbaaa1b2b3dfd8ed1804a6c475dc487f5cff3a8b",
+        "message_id": 54,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
