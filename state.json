@@ -5102,7 +5102,7 @@
       },
       {
         "at": "2026-12-02T19:01:33.423587+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_maxpayne_easter_2026",
         "source_hashes": [
           "d2ff8f4246df8846266f6b373e5e7ee81e8652f9ff08315a1e4a63f16a2c1ee0"
@@ -5200,7 +5200,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "783e3a68ee0575437aec5666ece244ae259ddae9359d5ac8c24a8a77e526ebb2"
+        "image_hash": "783e3a68ee0575437aec5666ece244ae259ddae9359d5ac8c24a8a77e526ebb2",
+        "message_id": 56,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
