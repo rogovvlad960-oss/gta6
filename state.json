@@ -4855,7 +4855,7 @@
       },
       {
         "at": "2026-12-02T14:46:08.644396+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_real_mandy_2026",
         "source_hashes": [
           "8226cde4ca381cffac72a035c94737a936b1bd172d9a59b9dd0dedfc445df0ea"
@@ -4965,7 +4965,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "a31728961c575e0fabe7d042ba80af7a0dca1fe03debda064dd18d7e5196dc36"
+        "image_hash": "a31728961c575e0fabe7d042ba80af7a0dca1fe03debda064dd18d7e5196dc36",
+        "message_id": 53,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
