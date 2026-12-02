@@ -4603,7 +4603,7 @@
       },
       {
         "at": "2026-12-02T08:01:19.077853+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_vehicle_loot_2026",
         "source_hashes": [
           "e3992a69831042a5b802a9cce261ffbd3aed9d455d6711b1efad7e84adebc805"
@@ -4714,7 +4714,9 @@
           "recomposed": true,
           "body_text_on_image": false
         },
-        "image_hash": "b1dee6f6edd7ec58896d3f8c58ebc83e1e47fed75986818420548e3a43f5fb62"
+        "image_hash": "b1dee6f6edd7ec58896d3f8c58ebc83e1e47fed75986818420548e3a43f5fb62",
+        "message_id": 50,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
