@@ -5091,12 +5091,14 @@
       {
         "at": "2026-12-02T17:30:44.901213+00:00",
         "kind": "poll",
-        "status": "pending",
+        "status": "sent",
         "destination": "channel",
         "event_key": "daily_poll_2026-12-02",
         "poll_template": "playstyle",
         "source_hashes": [],
-        "tokens": []
+        "tokens": [],
+        "message_id": 55,
+        "poll_id": "5224349496745403658"
       }
     ],
     "examined": {
