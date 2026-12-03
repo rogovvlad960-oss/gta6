@@ -5210,7 +5210,7 @@
       },
       {
         "at": "2026-12-03T06:01:20.437506+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gtavi_screenshot_weekly_community_2026",
         "source_hashes": [
           "1a959d3f4d359ef1b7041034d40b9b897f697937395e3f41613671d500d92112"
@@ -5305,7 +5305,9 @@
           "recomposed": true,
           "body_text_on_image": false
         },
-        "image_hash": "8d7a29e227163e03af9fec2ee54314a2a5c93aaabc249128a3cbe38f75574924"
+        "image_hash": "8d7a29e227163e03af9fec2ee54314a2a5c93aaabc249128a3cbe38f75574924",
+        "message_id": 57,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
