@@ -5810,6 +5810,16 @@
         "image_hash": "76b6ea4403b1e6eb27d4f5148919962b80095cfb1bc31e49ca0ebae8128874c9",
         "message_id": 61,
         "custom_emoji_ids": []
+      },
+      {
+        "at": "2026-12-03T17:00:46.903290+00:00",
+        "kind": "poll",
+        "status": "pending",
+        "destination": "channel",
+        "event_key": "daily_poll_2026-12-03",
+        "poll_template": "bug",
+        "source_hashes": [],
+        "tokens": []
       }
     ],
     "examined": {
