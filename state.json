@@ -5829,7 +5829,7 @@
       },
       {
         "at": "2026-12-03T19:01:33.653099+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_snapmatic_drugs_hunting",
         "source_hashes": [
           "7bc5a9b212fbb27ca0f4d08484d8738a1a1836b7fca315bbf0cd493d04522f3a"
@@ -5951,7 +5951,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "b5e29a943a84b344b82256bbe7400fa897589228d8aa6b7c62ea22fbc89804f4"
+        "image_hash": "b5e29a943a84b344b82256bbe7400fa897589228d8aa6b7c62ea22fbc89804f4",
+        "message_id": 63,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
