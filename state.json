@@ -5315,7 +5315,7 @@
       },
       {
         "at": "2026-12-03T08:31:11.187079+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_vehicle_tier_2026",
         "source_hashes": [
           "c028fab735b6aaf055143e318228733b4e41b34d0f95ca845c0206abb4b889cf"
@@ -5433,7 +5433,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "28db1b32236d8cdabc1897ea2f68c5d8bd1654a6239726984d1d7197798124d7"
+        "image_hash": "28db1b32236d8cdabc1897ea2f68c5d8bd1654a6239726984d1d7197798124d7",
+        "message_id": 58,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
