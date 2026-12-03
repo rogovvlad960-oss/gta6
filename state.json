@@ -5814,12 +5814,14 @@
       {
         "at": "2026-12-03T17:00:46.903290+00:00",
         "kind": "poll",
-        "status": "pending",
+        "status": "sent",
         "destination": "channel",
         "event_key": "daily_poll_2026-12-03",
         "poll_template": "bug",
         "source_hashes": [],
-        "tokens": []
+        "tokens": [],
+        "message_id": 62,
+        "poll_id": "5226601296559087881"
       }
     ],
     "examined": {
