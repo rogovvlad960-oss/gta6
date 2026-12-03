@@ -5562,7 +5562,7 @@
       },
       {
         "at": "2026-12-03T13:01:12.856790+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gtavi_multiplayer_100players_pets",
         "source_hashes": [
           "ed9c92ee1b962f0c45ee5d2dd5016e7ae949d5d819715fafa859dc6649c9e3dd"
@@ -5683,7 +5683,9 @@
           "recomposed": true,
           "body_text_on_image": false
         },
-        "image_hash": "f34fd008c7979f5a38910a2a4f3da29a72f836f1079103794953181c1a6d97e1"
+        "image_hash": "f34fd008c7979f5a38910a2a4f3da29a72f836f1079103794953181c1a6d97e1",
+        "message_id": 60,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
