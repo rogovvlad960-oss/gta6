@@ -5957,7 +5957,7 @@
       },
       {
         "at": "2026-12-04T06:01:18.454575+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gtavi_vehicle_collection_2026",
         "source_hashes": [
           "253281f7a004ac7c816cd9aeda0dcf36ecccaaa86cd4a12197c995892daeaa7d"
@@ -6059,7 +6059,9 @@
           "recomposed": true,
           "body_text_on_image": false
         },
-        "image_hash": "2f842f583c405e6fa925d4aad2c2194e6ab47086ad99df6ac161fdc130230951"
+        "image_hash": "2f842f583c405e6fa925d4aad2c2194e6ab47086ad99df6ac161fdc130230951",
+        "message_id": 64,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
