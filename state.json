@@ -6446,7 +6446,8 @@
       "7bc5a9b212fbb27ca0f4d08484d8738a1a1836b7fca315bbf0cd493d04522f3a": "2026-12-03T12:32:54+00:00",
       "253281f7a004ac7c816cd9aeda0dcf36ecccaaa86cd4a12197c995892daeaa7d": "2026-12-03T13:33:21+00:00",
       "ffedbcd703b043f92f6dec0b75561376a07ded65f7e3d731e83e8f234e16e67c": "2026-12-03T10:35:08+00:00",
-      "ee5f3a81c8622dad5e57f90a155d8512164c2fa84a765f2c7efeb1a5a528dad8": "2026-12-04T09:21:43+00:00"
+      "ee5f3a81c8622dad5e57f90a155d8512164c2fa84a765f2c7efeb1a5a528dad8": "2026-12-04T09:21:43+00:00",
+      "684b8cca432ffd25c2cf9a5ef80b52c30841125d6c04ec223aa727c0fac1804e": "2026-12-04T11:27:55+00:00"
     },
     "attempts": {
       "2026-11-18": 9,
@@ -7260,10 +7261,10 @@
       }
     },
     "last_selection": {
-      "at": "2026-12-04T11:16:17.917775+00:00",
+      "at": "2026-12-04T13:01:18.103066+00:00",
       "reason": "sent",
       "source_ids": [
-        "gta6deluxe/2614"
+        "GTAVIStar/1138"
       ]
     },
     "video_review_queue": {
