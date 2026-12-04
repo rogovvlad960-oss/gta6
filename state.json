@@ -6534,7 +6534,7 @@
       },
       {
         "at": "2026-12-04T19:01:25.275168+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_bmx_glide_2026",
         "source_hashes": [
           "70498e4a0bcd5529384c596e1e95e77e480252649af8153ac637cb0795dd6417"
@@ -6650,7 +6650,9 @@
           "recomposed": true,
           "body_text_on_image": false
         },
-        "image_hash": "09f13d692b5b13ebaa9768dc7b4899c8fb27873aa57d8ad72365f2f0d7255969"
+        "image_hash": "09f13d692b5b13ebaa9768dc7b4899c8fb27873aa57d8ad72365f2f0d7255969",
+        "message_id": 70,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
