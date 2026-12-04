@@ -6168,7 +6168,7 @@
       },
       {
         "at": "2026-12-04T11:16:12.651239+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_return_vapid_ganado_2614",
         "source_hashes": [
           "ee5f3a81c8622dad5e57f90a155d8512164c2fa84a765f2c7efeb1a5a528dad8"
@@ -6295,7 +6295,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "832bbcc56ec3191a3282ad1a64208f5ff4b9d757844091f0faf6d84318ea01aa"
+        "image_hash": "832bbcc56ec3191a3282ad1a64208f5ff4b9d757844091f0faf6d84318ea01aa",
+        "message_id": 66,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
