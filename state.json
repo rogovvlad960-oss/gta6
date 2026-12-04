@@ -6301,7 +6301,7 @@
       },
       {
         "at": "2026-12-04T13:01:13.197922+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gtavi_online_new_features_2026",
         "source_hashes": [
           "684b8cca432ffd25c2cf9a5ef80b52c30841125d6c04ec223aa727c0fac1804e"
@@ -6403,7 +6403,9 @@
           "recomposed": true,
           "body_text_on_image": false
         },
-        "image_hash": "8f2f14708e8751a151021bc3dd06b871431bbded09a3b2f5fcfc9527b2700ba9"
+        "image_hash": "8f2f14708e8751a151021bc3dd06b871431bbded09a3b2f5fcfc9527b2700ba9",
+        "message_id": 67,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
