@@ -6062,6 +6062,107 @@
         "image_hash": "2f842f583c405e6fa925d4aad2c2194e6ab47086ad99df6ac161fdc130230951",
         "message_id": 64,
         "custom_emoji_ids": []
+      },
+      {
+        "at": "2026-12-04T08:01:04.945548+00:00",
+        "status": "pending",
+        "event_key": "gta6_interactive_map_utility",
+        "source_hashes": [
+          "ffedbcd703b043f92f6dec0b75561376a07ded65f7e3d731e83e8f234e16e67c"
+        ],
+        "tokens": [
+          "04b1f0553eaddd07abed365e6fd345882c0cffb7d6e6cce58f1823df60f79d70",
+          "08e6ed0854fc50994a4dca62ee501d925ac4979b36bab19dcd4f3cd00c68ecec",
+          "196b46719a0df80d5b6aa257660c440e428640f1a236481d044bc8150be9709a",
+          "19d0b0d1f8ea0cfa7922420bdc2ffb8715c29e001fb3a265d56659778354675d",
+          "23a3e2f0d70ba32e89f61787e9f6625010ddf10279bd329cc10f85d1c7043863",
+          "23eb5b3847f1a4595fb29c0365e2068d9d9f9fdc52fe6c8a70360af1fe04d0e8",
+          "25b97397d83c482f4e8ae67f8433464ebfbec4b440b472706f807bc0250fe4a3",
+          "2660ee8b323a20ea6e09ec337399cf1affcd51f15a66df5bb920fd89984d69f2",
+          "26b5a9fd153f7fbc8a9b21ee210713ccef38c4055870b7435d2c72d084f35f02",
+          "29c96bad7e64df7b7ee5b238ed6d93dd06e72333b079024664451c2c9a7fcff8",
+          "2c05a0418f76f6f5f9fabc7679b1e91ef1f37f0faed5ac0756dfbcb360f706a7",
+          "2fbdadba390838b4798325fb6fcc5b4a765e39d25620a94a71b99cfc51552f24",
+          "43b2350c0c2a376c00312667aa8815ee0b282e88d351dd25891e7b44e3e0f72d",
+          "4a5d5fa33e2e34a00e1097c24b42fcff54df02f39ea42c6392f9aebd64dcfd82",
+          "534730707f3a8d1ab45a6d3f9107b2ea64d911a97fce1c4f083218bd6e72b63b",
+          "53ef5019445a3bc279cf5e412753d271ce60ab8de99bf3389caff30ce29f6cd5",
+          "5acef06c8ed490a2d6faed7e50c59ba6b8337d3c8dbc860e0bc4e46caf9d5c6a",
+          "5b85e894472e21546262ed149e8488ae0c1e4d231f2371263d01b6d2176b5650",
+          "5f3ef4cbe539951f869017c7bfa83e52fe66d1906d226b41929cab868229416e",
+          "65ace117155e9f769d225836a9d3891a2075380e2b3eb15036446c0ad1a6f3a9",
+          "672ee77926f3c20490410fbf050e8211ac55948e60e639d611e845cff30ddd9d",
+          "6a530de6efb58d238053ac4bf748c63c905f290b8a5f1135be0e5182b1707d3e",
+          "6a739b026b76492d343f580cab648f7d2b5c151f110c084aa5890c53c69f95e3",
+          "6d6c5f99ea105a1fbc59b386fb8e83b879bbc26562ed1ae499f5759cd2908063",
+          "6f6228ed6f275f3234f0a2db244266ff710ac23f649da61a0e1216c2c8a8e04e",
+          "7028e8199232abd3113e4b8dbc1ee6d126ad349dcff5e6f70914cf30b0d0a62f",
+          "7d2eeef297b890d726bb8bd94c244f9134ceb21d697ad31e037717f43ad60880",
+          "815a9c821bf074af6a948e34788af4834748d6007e711711f688a1fec0988b7b",
+          "85784338a10ee457aed1066c24c7cbe5d04397066383def522ff2285920f4150",
+          "954191ef63f75925944b4726274ed02491af3de5e6b3d41a774bfb27dd18cee1",
+          "95ca6084e3aad657d246584ae4f6b1e1812ed46ee9683b9cbf8484f473f582ef",
+          "979fa6bf503cbb222a48fbcaf2023e68319948e572447673d5d699fd50c03f42",
+          "a54c2040fc3ffcfaa611e6547f329f6b985bfcda38a125bebb2ab92dffec6c17",
+          "a7ceefd73ed2d263e3240e2f108fa1730bb9ccfa3acfac2a4290562faafbbaa4",
+          "a87ac0d75d4dff14ef5e446c44484b539a7ab3538844fbe7f12db7e80f4bc34e",
+          "abbdd50024df2aad191717e0a8a0b84652ab183bbddd78acb08ab9fe5f4341e2",
+          "b16a97773ab994b40c8c829bdbcfdf9a2d99433fdda035c6c6d0b08fdd258d0b",
+          "b508e17f526ba1583979016161c652d400bc0432b527d356492a7d6aeaf60b37",
+          "b7738e2aa39cc653099c1e0939274696e53d85728a23c12d34b2b4291eb24827",
+          "babbeabb359e0ece75f44015c09715533cf8d0e69b9b6652ae99b61b41a45d8e",
+          "bc93550099115b19f9cd3b99dc01d91ab413390e70d10379f1157ae9cddb1dfa",
+          "bdefbe6e799de26ac3111552b6bd4d30e928194197945ae2b3dc2f5df14f1e17",
+          "c3f4e339e91b32f937dc315ca33043d1c80ba5d98d50f51e7e05c53960aa1090",
+          "c7deb5a8c3ca9d3e828d0250a4c7040ee5d4407683c918bcd53b9c54c5b4228c",
+          "cf3139e476f10c8450a4a4ba7f2528fa69e6daccd056453c2ed37da98f54e77f",
+          "d1c8c12b77e7446c9e64bb62e10f63c67d6960752ce5a619e4fd2811af30611b",
+          "d77ccb69e3f915ed75b4a2db3ff5893fdd0f433e02fdff100441fb843aae585b",
+          "dbf213197f227901d1407e2fd38c498bb49fa976e3bf0687bdb24b85dc74201c",
+          "dcd367967bae220e40f2ce77ce661a656ef438f5e963a8c87ec25ed9d2fc00de",
+          "de137b0c58c6b7433cecc8d00a1cb20256fadcb3272a1abd54332babaa7a1cc7",
+          "e1953fbc4d5697dac3f46ea0f792514d8b53e994425d88aea9648435ea119fac",
+          "e371cacf2215019391818c569f4f440e7dece808a32af5c19d354d07a9af782e",
+          "e79c22ccc64d61f8be71a1ef928cced9d058d947467888e33f5f5df6c005336e",
+          "e79fccd04bfe3a053c3d45f5e1b70004c3ca5898e14bcc665607aa72fc183683",
+          "ea8fc6517d5d885a0150d9421619f6a8280472ae4390d2c61562ff66b4910c6c",
+          "f1a19dcbecc4faba13d0b15e9f39b111bbec02158f127e0122c8d16889fae03b",
+          "f29bf20a258dfad6a408ed2ba4735be51077669095fa1e175be2f7ba45690c4c",
+          "fa41cd6d6a27b5fa0d550ae130738354dfcf017660ba66efc040b2461a16d34d",
+          "fb61291dc989853e3307bd7992d9a391601f440292db86631932f38776317408",
+          "fcc2f530114b48dd4af9f65450a51a8145aeb805e98ad81685ff9d9e54a56b77"
+        ],
+        "evidence": [
+          {
+            "url": "https://t.me/gta6deluxe/2600",
+            "quote_sha256": "2dfb74ba0a9e2f84e1f3b4b724ce66541b0731885d62495b1ba732bdf53d9892"
+          }
+        ],
+        "test": false,
+        "destination": "channel",
+        "publication_slot": "2026-12-04T11:00:00+03:00",
+        "image_branding": {
+          "style": "lesterdossier-editorial-v1",
+          "source_sha256": "e85585b0e2239cc5945073160519e0fc5fc9f937ebce591d4a2f0b76b964a204",
+          "output_sha256": "3a71d5c01d2bf6cd2c3fa171f87038c23d6140633a012b3ee7152006d1231a24",
+          "source_size": [
+            796,
+            800
+          ],
+          "output_size": [
+            1600,
+            2000
+          ],
+          "source_fully_visible": true,
+          "source_rect": [
+            80,
+            355,
+            1520,
+            1802
+          ],
+          "recomposed": true
+        },
+        "image_hash": "3a71d5c01d2bf6cd2c3fa171f87038c23d6140633a012b3ee7152006d1231a24"
       }
     ],
     "examined": {
