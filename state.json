@@ -6523,12 +6523,14 @@
       {
         "at": "2026-12-04T17:00:43.075681+00:00",
         "kind": "poll",
-        "status": "pending",
+        "status": "sent",
         "destination": "channel",
         "event_key": "daily_poll_2026-12-04",
         "poll_template": "details",
         "source_hashes": [],
-        "tokens": []
+        "tokens": [],
+        "message_id": 69,
+        "poll_id": "5228993382889559369"
       }
     ],
     "examined": {
