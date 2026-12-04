@@ -6065,7 +6065,7 @@
       },
       {
         "at": "2026-12-04T08:01:04.945548+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_interactive_map_utility",
         "source_hashes": [
           "ffedbcd703b043f92f6dec0b75561376a07ded65f7e3d731e83e8f234e16e67c"
@@ -6162,7 +6162,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "3a71d5c01d2bf6cd2c3fa171f87038c23d6140633a012b3ee7152006d1231a24"
+        "image_hash": "3a71d5c01d2bf6cd2c3fa171f87038c23d6140633a012b3ee7152006d1231a24",
+        "message_id": 65,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
