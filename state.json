@@ -6865,7 +6865,7 @@
       },
       {
         "at": "2026-12-05T12:16:10.099211+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_removed_mechanics_2026",
         "source_hashes": [
           "acf09b92037ed19f49118123373cc5b6279c71063b990bc83b3ce913ff2182c5"
@@ -6977,7 +6977,9 @@
           "recomposed": true,
           "body_text_on_image": false
         },
-        "image_hash": "4208932a2a22826a8f67a6b829c4c90ae40b9674ccf302bf344ebbe2168e2fc2"
+        "image_hash": "4208932a2a22826a8f67a6b829c4c90ae40b9674ccf302bf344ebbe2168e2fc2",
+        "message_id": 73,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
