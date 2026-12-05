@@ -6788,7 +6788,8 @@
       "684b8cca432ffd25c2cf9a5ef80b52c30841125d6c04ec223aa727c0fac1804e": "2026-12-04T11:27:55+00:00",
       "1f365d0a7e68c7ace080cd08be965e7b4e1363a0f3731ce2dbe6f9237acdbd3b": "2026-12-03T18:22:32+00:00",
       "70498e4a0bcd5529384c596e1e95e77e480252649af8153ac637cb0795dd6417": "2026-12-04T17:54:19+00:00",
-      "10b96755807a4b186c78a5f360b5bf32c01a53d2ccf87ea9d4178387cccafb1f": "2026-12-04T11:42:01+00:00"
+      "10b96755807a4b186c78a5f360b5bf32c01a53d2ccf87ea9d4178387cccafb1f": "2026-12-04T11:42:01+00:00",
+      "1b723c57945c18e9c278512244e4b671746742043eea8404688ed1f4e625e032": "2026-12-04T15:55:05+00:00"
     },
     "attempts": {
       "2026-11-18": 9,
@@ -7561,10 +7562,6 @@
         "until": "2026-12-05T07:00:42.053089+00:00",
         "reason": "no_supported_fresh_story"
       },
-      "1b723c57945c18e9c278512244e4b671746742043eea8404688ed1f4e625e032": {
-        "until": "2026-12-05T07:00:42.053089+00:00",
-        "reason": "no_supported_fresh_story"
-      },
       "4ca9d87be63cab9ceab1dae3716da227f2054c6463ec3300c97ec56772e1d817": {
         "until": "2026-12-05T07:00:42.053089+00:00",
         "reason": "no_supported_fresh_story"
@@ -7575,10 +7572,10 @@
       }
     },
     "last_selection": {
-      "at": "2026-12-05T07:01:16.295157+00:00",
-      "reason": "sent",
+      "at": "2026-12-05T08:15:59.685342+00:00",
+      "reason": "duplicate",
       "source_ids": [
-        "gta6deluxe/2619"
+        "gta6deluxe/2632"
       ]
     },
     "video_review_queue": {
