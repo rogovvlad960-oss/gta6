@@ -6759,7 +6759,7 @@
       },
       {
         "at": "2026-12-05T08:31:12.184172+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gtavi_red_dead_easter_2026",
         "source_hashes": [
           "4ca9d87be63cab9ceab1dae3716da227f2054c6463ec3300c97ec56772e1d817"
@@ -6855,7 +6855,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "29cc3bbe4da2bfa81ff6ed41e5de006826bd2f2a01ace72b1982c451c0a844f6"
+        "image_hash": "29cc3bbe4da2bfa81ff6ed41e5de006826bd2f2a01ace72b1982c451c0a844f6",
+        "message_id": 72,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
