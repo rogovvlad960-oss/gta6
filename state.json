@@ -7118,6 +7118,16 @@
         "image_hash": "0339446bf2039c4fe11eb12809eef55e898e981b02e2b1c72b968f9e5a2c6b34",
         "message_id": 74,
         "custom_emoji_ids": []
+      },
+      {
+        "at": "2026-12-05T17:00:43.367966+00:00",
+        "kind": "poll",
+        "status": "pending",
+        "destination": "channel",
+        "event_key": "daily_poll_2026-12-05",
+        "poll_template": "collect",
+        "source_hashes": [],
+        "tokens": []
       }
     ],
     "examined": {
