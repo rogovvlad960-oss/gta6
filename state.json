@@ -7133,7 +7133,7 @@
       },
       {
         "at": "2026-12-05T19:01:08.111616+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_metacritic_fall_2026",
         "source_hashes": [
           "9d70bf063faf5c3391c353e55a223b2cdfe055eabb2f8c3ef6e162dd4da29e76"
@@ -7220,7 +7220,9 @@
           "recomposed": true,
           "body_text_on_image": false
         },
-        "image_hash": "3ef093be89b995c743642e06dec33fce3462bc43a97e202651387f824d257a6c"
+        "image_hash": "3ef093be89b995c743642e06dec33fce3462bc43a97e202651387f824d257a6c",
+        "message_id": 76,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
