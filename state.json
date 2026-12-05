@@ -6664,7 +6664,7 @@
       },
       {
         "at": "2026-12-05T07:01:11.663492+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_jason_house_sims4_2026",
         "source_hashes": [
           "10b96755807a4b186c78a5f360b5bf32c01a53d2ccf87ea9d4178387cccafb1f"
@@ -6749,7 +6749,9 @@
           "recomposed": true,
           "body_text_on_image": false
         },
-        "image_hash": "6fe5f2e7902676c4d16c9dae8a5baf71175384db564ee89e704a8156a15cf0ce"
+        "image_hash": "6fe5f2e7902676c4d16c9dae8a5baf71175384db564ee89e704a8156a15cf0ce",
+        "message_id": 71,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
