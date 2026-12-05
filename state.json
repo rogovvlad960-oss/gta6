@@ -6991,7 +6991,7 @@
       },
       {
         "at": "2026-12-05T15:46:09.505520+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_merch_drop_2026",
         "source_hashes": [
           "1b45fca7248ff318187595ceb71baef5820ee6f1c77d58ada4176e2ae2ebf35f"
@@ -7115,7 +7115,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "0339446bf2039c4fe11eb12809eef55e898e981b02e2b1c72b968f9e5a2c6b34"
+        "image_hash": "0339446bf2039c4fe11eb12809eef55e898e981b02e2b1c72b968f9e5a2c6b34",
+        "message_id": 74,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
