@@ -6756,6 +6756,106 @@
         "image_hash": "6fe5f2e7902676c4d16c9dae8a5baf71175384db564ee89e704a8156a15cf0ce",
         "message_id": 71,
         "custom_emoji_ids": []
+      },
+      {
+        "at": "2026-12-05T08:31:12.184172+00:00",
+        "status": "pending",
+        "event_key": "gtavi_red_dead_easter_2026",
+        "source_hashes": [
+          "4ca9d87be63cab9ceab1dae3716da227f2054c6463ec3300c97ec56772e1d817"
+        ],
+        "tokens": [
+          "01ac60947c9cc0b37f1d907ce2ef20cffe9e9497d8022349dee0cb2bbf49d237",
+          "0453462f31b2bcf68e33a91f781b08dd5c985b78965be8af3122e02a912a39ed",
+          "0997713a91fc4b78e579929c583e4535216d188595ce556370e5929fa28f2591",
+          "0eaf3bbc5bbce2ab37c36ef70ba745f8388e8d8bd79cba981f45785ea6ce558c",
+          "16b0e1b161a71f174c5c7ce2d915245ed7a9d15b6a79dfcfaafe661322f9c203",
+          "17b88982d94187a9176338f1c9fca34ae3358181ac45275fea35891404961644",
+          "1925356803504e44bd021990adbff8dc3bab5b627cc718b77608c5b58c499dc0",
+          "1c6524695b6806907a732ab9f4d293f79d724720d95caba60cc1463252de7937",
+          "24c4fe61544dc2c74efcfd8b70505f583e01ee1a2fa3221064a95d3f947a97bb",
+          "2677dda91f61d6af75c62db5dc87fd5fdd124a6a180764191c660c71f89966a4",
+          "281ee6e915f63492dc10150805b65146c71731c6a5b158fb5b22d0596f299e27",
+          "2b03951cf0871724ff17c4f20ace68abca979c4fd8eec0a180a197d2dffbbd89",
+          "2e86a4c55167e0bf26e133aa10617b5c09a638a4e370616640a105249dbac013",
+          "3ad4b9d12dc13d4884ab0885c334bcf2d9e9cafb64de67d3f487f7ca79a78e10",
+          "42e5b1bbf6ec0123d38b10e133953206ff5572b29cabb2908e738deb7e4a01da",
+          "46b1fa5e36a62b59b0ea683671ccbef9e0343162918c4545a2d498d2dd1895aa",
+          "47074357c174e8324467d32d811e5a6a5c7e8419e63579c65d12367e216210c0",
+          "4b3dd2097ccc412b73245b108fcd8a089aa3bec4839236c397260a07939f85d4",
+          "4bc9274d8758b867e8c071a6082c68a2eb1668fc5ad34f631f96bf94f354c1e1",
+          "4fcfd7b06f8b1f90b9ab0e281137a4d8b8e56036ed1904145c693b23acc63397",
+          "54432b6de3ab39ac2e1b8b69c4e39c558523f7012e5a90c5e7d046974d305a43",
+          "5d196a618c74c1cec919fed3c698024bdab148d35d0af240b871191f81c0970a",
+          "642406c27fbb0d52c1ebec5b8dd96315b4d0971c6a15e95c3359d78e9a2e77de",
+          "6b4200134d24dd8d4fd7367dd4387ed6755c875abae980bc22c93f8105814eaf",
+          "6cc8b082f028fdc5fc0ffda483c9500076414494cdb34db4f92f969c361cb3ab",
+          "6dc1a2414192e394b53b325abe2155fe722cfdd6b976148b9ff59bda9fe297a7",
+          "6f6228ed6f275f3234f0a2db244266ff710ac23f649da61a0e1216c2c8a8e04e",
+          "7028e8199232abd3113e4b8dbc1ee6d126ad349dcff5e6f70914cf30b0d0a62f",
+          "72297c256d3598832d29339ff5d5b7a0572c4a22a2038716beabd9e7bb904ea3",
+          "7300cfb5d519f4b3d1f1098793368378853cde3feac1c85fb4e17bf484e45483",
+          "82e00e0ddca62598a1f5ff6dd44468b9985a7597c7c2189617da60e35ec1b8f8",
+          "890b533cf0f1cd21a4e5943a87a73d142a9cebc22939be49a0a29316db37b3bb",
+          "8d33b1b2f372ca02b546db9fd9a600fe0fc1de44f8a0183ac00339c26449c1ed",
+          "93f99616fe4335c2bc0c8f3a4f53027d724889d6fcf18ea1b31e0e9c96a31902",
+          "9d9f8f905ab28783907322bc45130efc2cd61dfa0b2b679340b56181f9414d7e",
+          "a024907359910909b6a02a404b26a941ab097ddc7e2ceb88f398e743d9bf47b3",
+          "a31585d05d9557a6cc2bf7c9a528a035668f5723b6e2670dc3c5dbe4d1b8d3d6",
+          "a755a3c0d507ad34820fbc7fda3b989998f2e6c183c23431ab1ec7cb5f1180df",
+          "abd7c78cf5b624de963e1804a7cd41b2676eb919400d71f0c95379bfa80e559c",
+          "ae43805ad206e44f4615d36bb2cd7627c17bea086538c0424fb96859fab6bb5d",
+          "b8f73a7f17421be08e691d37c84545399e5510bb404eaf5aeaade28f6c6bc0fc",
+          "b9531d5b55fb79e3a9394aea767f935063d048d6033a35c7fa89e83b75b775bd",
+          "bb9b270bc30868d4152bc23bd097db665b559d9c2507a30be7f3c528d658c43d",
+          "c2157b79fc46d1ef590269398569a9f0a3a2d12ebb70594196c236f9857acc9c",
+          "c3f4e339e91b32f937dc315ca33043d1c80ba5d98d50f51e7e05c53960aa1090",
+          "c4360ecc777e5cb2480c95bc70426e8d1f18b2e1841b0571e6bb838f63189b8c",
+          "cf3427259343bdbfe0b009caaa3d1d14e82162e0bd70ab9357900628f83859e4",
+          "d50d0b76bb81c41ace290e361c3cb5ab8750f1e5cf81f6596b14c64acb832c9d",
+          "d6262478c8acc48ac63aee3de7506cfd5b40d6f17327b54bf0c16df327cbcbf2",
+          "dd29933f950f2add17e5b4a8cf611057aebc59666a8c52f6438a2595c7bb825f",
+          "dd79d0759015008fc393d34141a52b78ee90872717ad2e310389224bce2b941f",
+          "e0f7330644922b82dfbc37c9a39453b6c6ff2a4edef88fc86d98f648ad16c78f",
+          "e8379fa3642fc2bcfe55c03a90336b73776282df44ec1e9b671e7c537ebe0685",
+          "ee9cd2bed518b2d33be31db7e96d61b8c0b30e976a122b98023bd81885775da3",
+          "efa347e905d194a8e8fcb4e949aa107076476b60ed1b5098ee09fd64edd92182",
+          "f041e884ad43752867864148ab80b8ef54d69806511d116926d6d9bed21d80a9",
+          "fa41cd6d6a27b5fa0d550ae130738354dfcf017660ba66efc040b2461a16d34d",
+          "fcbb5bcc4e5ab6eb3fb255c8819c8b17ea7214b8ffe8991fa81c7a65a860b5e8",
+          "fd131b8b0187bbd88cc2caa08b6df8462efc9a9baa4c186dd47dc34e0302ed0f"
+        ],
+        "evidence": [
+          {
+            "url": "https://t.me/GTAVIStar/1137",
+            "quote_sha256": "3c65007340d3ca85348133e36abfc6504b7b7d49ae9e17be5b00722288968199"
+          }
+        ],
+        "test": false,
+        "destination": "channel",
+        "publication_slot": "2026-12-05T11:00:00+03:00",
+        "image_branding": {
+          "style": "lesterdossier-editorial-v1",
+          "source_sha256": "453f235119dfe65d3d06e3e3f6525162c46b9218bbc63b94b36905e8daec96b0",
+          "output_sha256": "29cc3bbe4da2bfa81ff6ed41e5de006826bd2f2a01ace72b1982c451c0a844f6",
+          "source_size": [
+            800,
+            450
+          ],
+          "output_size": [
+            1600,
+            1400
+          ],
+          "source_fully_visible": true,
+          "source_rect": [
+            80,
+            374,
+            1520,
+            1184
+          ],
+          "recomposed": true
+        },
+        "image_hash": "29cc3bbe4da2bfa81ff6ed41e5de006826bd2f2a01ace72b1982c451c0a844f6"
       }
     ],
     "examined": {
