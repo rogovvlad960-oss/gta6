@@ -7016,7 +7016,8 @@
       "70498e4a0bcd5529384c596e1e95e77e480252649af8153ac637cb0795dd6417": "2026-12-04T17:54:19+00:00",
       "10b96755807a4b186c78a5f360b5bf32c01a53d2ccf87ea9d4178387cccafb1f": "2026-12-04T11:42:01+00:00",
       "1b723c57945c18e9c278512244e4b671746742043eea8404688ed1f4e625e032": "2026-12-04T15:55:05+00:00",
-      "4ca9d87be63cab9ceab1dae3716da227f2054c6463ec3300c97ec56772e1d817": "2026-12-03T16:40:01+00:00"
+      "4ca9d87be63cab9ceab1dae3716da227f2054c6463ec3300c97ec56772e1d817": "2026-12-03T16:40:01+00:00",
+      "acf09b92037ed19f49118123373cc5b6279c71063b990bc83b3ce913ff2182c5": "2026-12-03T13:04:24+00:00"
     },
     "attempts": {
       "2026-11-18": 9,
@@ -7764,20 +7765,16 @@
         "until": "2026-12-05T12:00:49.291172+00:00",
         "reason": "no_supported_fresh_story"
       },
-      "acf09b92037ed19f49118123373cc5b6279c71063b990bc83b3ce913ff2182c5": {
-        "until": "2026-12-05T12:00:49.291172+00:00",
-        "reason": "no_supported_fresh_story"
-      },
       "9d70bf063faf5c3391c353e55a223b2cdfe055eabb2f8c3ef6e162dd4da29e76": {
         "until": "2026-12-05T12:00:49.291172+00:00",
         "reason": "no_supported_fresh_story"
       }
     },
     "last_selection": {
-      "at": "2026-12-05T08:31:17.692136+00:00",
+      "at": "2026-12-05T12:16:14.631076+00:00",
       "reason": "sent",
       "source_ids": [
-        "GTAVIStar/1137"
+        "GTAVIStar/1133"
       ]
     },
     "video_review_queue": {
