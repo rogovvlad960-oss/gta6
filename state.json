@@ -7322,7 +7322,7 @@
       },
       {
         "at": "2026-12-06T08:01:13.903170+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_snow_weather_2026",
         "source_hashes": [
           "c970d5cdea5b0a45fd2e1d011af6531dc2fd2d6095a6805e55414b357fb40ae0",
@@ -7436,7 +7436,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "2922317afd415bd776a1ebd3068e8a3c87a1930ea452bc2403bf2bad141f231c"
+        "image_hash": "2922317afd415bd776a1ebd3068e8a3c87a1930ea452bc2403bf2bad141f231c",
+        "message_id": 78,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
