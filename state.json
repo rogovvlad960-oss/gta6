@@ -7548,7 +7548,7 @@
       },
       {
         "at": "2026-12-06T14:01:15.343024+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gta6_cj_reference_2026",
         "source_hashes": [
           "ca7a5b2b3bef06205e2f171c3186c27c9a2a6e7f1fcfc23c7dc73e55f2b3c651"
@@ -7641,7 +7641,9 @@
           ],
           "recomposed": true
         },
-        "image_hash": "00f43149c3dc81f49e01bae9d636fcf0594d1144bbb3a7160831f3a2a26c995b"
+        "image_hash": "00f43149c3dc81f49e01bae9d636fcf0594d1144bbb3a7160831f3a2a26c995b",
+        "message_id": 80,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
