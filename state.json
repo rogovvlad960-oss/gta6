@@ -7442,7 +7442,7 @@
       },
       {
         "at": "2026-12-06T11:16:09.116692+00:00",
-        "status": "pending",
+        "status": "sent",
         "event_key": "gtavi_contest_2026_12",
         "source_hashes": [
           "62f89b7d0b1dee425ffa59c4ab00b90d78985badccd42cbfa4daec9a06459d06"
@@ -7542,7 +7542,9 @@
           "recomposed": true,
           "body_text_on_image": false
         },
-        "image_hash": "c0da3c36ed172757a7d27565147801482a2defd0940e93f419994a5869cafaef"
+        "image_hash": "c0da3c36ed172757a7d27565147801482a2defd0940e93f419994a5869cafaef",
+        "message_id": 79,
+        "custom_emoji_ids": []
       }
     ],
     "examined": {
