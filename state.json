@@ -7545,6 +7545,103 @@
         "image_hash": "c0da3c36ed172757a7d27565147801482a2defd0940e93f419994a5869cafaef",
         "message_id": 79,
         "custom_emoji_ids": []
+      },
+      {
+        "at": "2026-12-06T14:01:15.343024+00:00",
+        "status": "pending",
+        "event_key": "gta6_cj_reference_2026",
+        "source_hashes": [
+          "ca7a5b2b3bef06205e2f171c3186c27c9a2a6e7f1fcfc23c7dc73e55f2b3c651"
+        ],
+        "tokens": [
+          "01662f1775dfee796017e64fca3ff36908969c08043fe79d82d3ef81fdcec2ec",
+          "072bc698f9ff3bb4697047ece6a32c2457039b3e8c564664f5c239021902b7f6",
+          "0ab8ba6d5f00a361d124c373be29b8f4c97cf4b1dc180f8f17dbade39d78176b",
+          "0fe2284ee1463a0381ed51610a4a7adcf4b012ada3ccff50ba03cf500ce33ba5",
+          "17b88982d94187a9176338f1c9fca34ae3358181ac45275fea35891404961644",
+          "1f100ef5be422e3e4825403145818bd2a465c18642d0f6df2516eb4929950e9c",
+          "207a5b8ea3f75f9f801d3f22aceb60dbfe4a2ae815f4a0bbaa2937de650bdf0a",
+          "219e54e36becafdee27c8d7dc2ef0a10b01a43522cfcbe1b39efc572c4a44954",
+          "288bbbfae8b638681cd1847027aaeda9c323f61f31630a1b74c2701479f22927",
+          "2991bbea66ca04d60d8d9886690cf8f849eebf478a93677b0574a85b7f193051",
+          "32aaf63eb3b0f02deee3f8ca2646182ba9a0da182b6a132f9d90bb128a9e55cb",
+          "3d3d6335847ff889905bdea8a90b6facf834f066a36beae60bf919d0d95d5e91",
+          "3d761a40db8171ceceb1e158bdaedd36a17f4926e7f58412a206dda2616013cf",
+          "4557a0f84a4c0899bf1b8544b79c2cd70c52f060baa012e542fbb498b1b9d139",
+          "530efcbf0938537960a276bb5304c70a4a22b3f85c543fc0f0246168ad8d3c54",
+          "54432b6de3ab39ac2e1b8b69c4e39c558523f7012e5a90c5e7d046974d305a43",
+          "57d5691410f80d36a678da06f821bbd17231f576c2335e7b8bc391a56ee61060",
+          "5e09c838acd2cfd521e5b09b7c0f42790bb8a662aa344c973c24be59b205de8a",
+          "6380983a2dfdf4cdf7f9d1f058ec1a87f041d9f365f41600e3458d23039f4f14",
+          "65ace117155e9f769d225836a9d3891a2075380e2b3eb15036446c0ad1a6f3a9",
+          "696a3ab58f0c9aed77780ac1811fd33759288453ec5454ffadad7c520da84a0e",
+          "6c1fa725eee8ba7d172c21cb8368278afcf6aefc01ae09cd9a9b83f7c2c50659",
+          "6ffd589beed1f94ebb2a583b76838df9e75264032f5391dd9bfa8284b165bfcc",
+          "72297c256d3598832d29339ff5d5b7a0572c4a22a2038716beabd9e7bb904ea3",
+          "7379ce5d672d87dcf1713151bd3e96956f17bbb56fcef5db97e7ea585644dd06",
+          "73e63318b26afddc6890bba6c9c35fb36ff56c36328a89a8d525287ebb23b0c8",
+          "7c139548ffbe44067849f1ec5ca47992afec447f7e419a06d4ffab77632a18cd",
+          "86842df1e6a2b5ab91c71a2fcde5edd34681e61f7829ed9c1dbdaf54c389b21b",
+          "8981611a48d26d2142c1de50fb7edcde520d64c3d5612b6a52ec041db3479454",
+          "8d8d50db5aa9b4645e8f800e6fb2674949d631772f9e9e2f6e0794921561cce9",
+          "8f3489721d46c3ce9299c72d861c4dbd893acf5b3da637a01a08878d3dc22763",
+          "9079c62e9e8ae92fd2109a204802d6f3a7a12187abbcf46cdb30309a844c35c0",
+          "93f99616fe4335c2bc0c8f3a4f53027d724889d6fcf18ea1b31e0e9c96a31902",
+          "942f2bfb27387e026b90441a329cb1f02084d05efe4c50522ea6b2652befe19e",
+          "9509a71b99f0d0066ce21bd44e17bf6b00b91fe0fb8b1d5066fd1b12c9f7d141",
+          "95df7c5f0eae47b9b8a4bf810c794a0c480a21928a368b115e7a48d7a447e431",
+          "987ff8cd9950cacc7493d115a729947cfe01d27475e88db7bbb24ed171469bfd",
+          "a731f87156a46732da64390048fa5e7d6e9c0a9c5830953959a93259abb9261c",
+          "a833b94c08bf6b4274d532fbd53ece1bd341f94ec2fc541cf3defb17e655c6d6",
+          "aeee726d05d98001dccc69e899fb2be94f52e4a2a297f45ca006ce0b376e3b58",
+          "af485a932aee1d1333ac631c418ffe1edf893741f5e16adb9938e32dee7bcff1",
+          "af6bcc58a0863204c62be96e7d264079b616137bdabe6ebb8b3f363797c26405",
+          "b3eccd7cb8480a09e8ba71092c5d49f09a1e6ab7ff4e71c9d7c96a3eb0b0fb52",
+          "b9531d5b55fb79e3a9394aea767f935063d048d6033a35c7fa89e83b75b775bd",
+          "ba63b8e620697f01568c4633f5ad2720eee1650e21d92ae271569e79740a2659",
+          "bb9b270bc30868d4152bc23bd097db665b559d9c2507a30be7f3c528d658c43d",
+          "bfe072b3a1c5512f482a9c5272a58516cd02957d504c7939e42a7d061b5c31b8",
+          "c3f4e339e91b32f937dc315ca33043d1c80ba5d98d50f51e7e05c53960aa1090",
+          "c45d55c3b9bf9c46a152c1862245ff02e5462692d6c576f310a98d554bbe0842",
+          "cb71b3a20ce0e7bd9f5765bff632b7fd241402f724a58d4fd0bb101055f43a4a",
+          "cf2257008bc3b3d620dc2494d4d1a6157072b4e8864fbddea1f0a5de6b16cd43",
+          "d8a4948ad1be4820243429d86ab7946bd7345f95dc7d90c91e207d503da95324",
+          "de00f276d1d2f40bfe92bcf30ee055d2e07580f74060cb01ce45fc4a84801674",
+          "ec7d1d6535a69fb9b8105ede745f9db39bf4520e193facf9872f3ff52a43479b",
+          "ed02f9684a1c245a9f1c6f21029e43c4b1467b1f5852b315804cbc536ec37a96",
+          "fa41cd6d6a27b5fa0d550ae130738354dfcf017660ba66efc040b2461a16d34d"
+        ],
+        "evidence": [
+          {
+            "url": "https://t.me/gta6deluxe/2655",
+            "quote_sha256": "c6e398e25ef12f17736b2d3c2cd030d5bdf069095535701b9617b2c1320380a4"
+          }
+        ],
+        "test": false,
+        "destination": "channel",
+        "publication_slot": "2026-12-06T16:00:00+03:00",
+        "image_branding": {
+          "style": "lesterdossier-editorial-v1",
+          "source_sha256": "356b301e5231ad9a9e5912d51c3873adbb3da32a7625715f9cd787ff22e17386",
+          "output_sha256": "00f43149c3dc81f49e01bae9d636fcf0594d1144bbb3a7160831f3a2a26c995b",
+          "source_size": [
+            320,
+            180
+          ],
+          "output_size": [
+            1600,
+            1400
+          ],
+          "source_fully_visible": true,
+          "source_rect": [
+            80,
+            374,
+            1520,
+            1184
+          ],
+          "recomposed": true
+        },
+        "image_hash": "00f43149c3dc81f49e01bae9d636fcf0594d1144bbb3a7160831f3a2a26c995b"
       }
     ],
     "examined": {
