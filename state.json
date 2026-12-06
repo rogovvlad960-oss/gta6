@@ -8464,6 +8464,10 @@
       "022384a55849e0f98e60a6952c248260c4ee1a2c0a1e165d36bb3209c609a76d": {
         "until": "2026-12-04T16:00:47.331036+00:00",
         "reason": "no_supported_fresh_story"
+      },
+      "cda9f3b855845d5a42e56d4ed7d1d8dbfbf9564e8657a1c44ec5d1ce79255db5": {
+        "until": "2026-12-06T16:15:41.869643+00:00",
+        "reason": "no_supported_fresh_story"
       }
     },
     "last_selection": {
