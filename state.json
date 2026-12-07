@@ -7664,12 +7664,14 @@
       {
         "at": "2026-12-07T17:15:45.738981+00:00",
         "kind": "poll",
-        "status": "pending",
+        "status": "sent",
         "destination": "channel",
         "event_key": "daily_poll_2026-12-07",
         "poll_template": "driving",
         "source_hashes": [],
-        "tokens": []
+        "tokens": [],
+        "message_id": 82,
+        "poll_id": "5240275110924917947"
       }
     ],
     "examined": {
