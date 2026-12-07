@@ -8036,7 +8036,7 @@
       "external_clock": "cloudflare",
       "scheduled_at": "2026-12-07T17:15:31.000Z"
     },
-    "last_schedule_slot": "2026-12-07T20:15",
+    "last_schedule_slot": "2026-12-07T20:30",
     "schedule_checks": [
       {
         "at": "2026-12-04T14:05:54.573257+00:00",
