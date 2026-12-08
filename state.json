@@ -8082,6 +8082,10 @@
       {
         "at": "2026-12-08T09:45:54.751495+00:00",
         "code": "monthly_ai_budget_reached"
+      },
+      {
+        "at": "2026-12-08T10:00:52.536777+00:00",
+        "code": "monthly_ai_budget_reached"
       }
     ],
     "route": {
