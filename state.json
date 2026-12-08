@@ -8094,6 +8094,10 @@
       {
         "at": "2026-12-08T10:31:04.187349+00:00",
         "code": "monthly_ai_budget_reached"
+      },
+      {
+        "at": "2026-12-08T10:45:53.209136+00:00",
+        "code": "monthly_ai_budget_reached"
       }
     ],
     "route": {
