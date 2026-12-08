@@ -8090,6 +8090,10 @@
       {
         "at": "2026-12-08T10:15:55.449634+00:00",
         "code": "monthly_ai_budget_reached"
+      },
+      {
+        "at": "2026-12-08T10:31:04.187349+00:00",
+        "code": "monthly_ai_budget_reached"
       }
     ],
     "route": {
