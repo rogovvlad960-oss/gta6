@@ -7753,10 +7753,6 @@
     },
     "errors": [
       {
-        "at": "2026-11-27T19:01:19.986313+00:00",
-        "code": "private_delivery_formatting_warning"
-      },
-      {
         "at": "2026-11-29T15:31:17.636061+00:00",
         "code": "private_delivery_formatting_warning"
       },
@@ -8150,6 +8146,10 @@
       },
       {
         "at": "2026-12-09T09:31:16.367421+00:00",
+        "code": "monthly_ai_budget_reached"
+      },
+      {
+        "at": "2026-12-09T09:45:58.080709+00:00",
         "code": "monthly_ai_budget_reached"
       }
     ],
