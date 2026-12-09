@@ -8159,14 +8159,14 @@
     },
     "policy": "rumors-v3-media-queue",
     "last_check": {
-      "at": "2026-12-09T14:00:55.051734+00:00",
+      "at": "2026-12-09T14:16:06.254099+00:00",
       "result": {
         "idle": "daily_model_attempt_cap",
         "new_candidates": 17
       },
       "trigger": "workflow_dispatch",
       "external_clock": "cloudflare",
-      "scheduled_at": "2026-12-09T14:00:31.000Z"
+      "scheduled_at": "2026-12-09T14:15:31.533Z"
     },
     "last_schedule_slot": "2026-12-09T17:15",
     "schedule_checks": [
@@ -8412,17 +8412,6 @@
       }
     ],
     "external_clock_checks": [
-      {
-        "at": "2026-12-08T17:15:59.905838+00:00",
-        "scheduled_at": "2026-12-08T17:15:31.000Z",
-        "result": {
-          "delivered": true,
-          "kind": "poll",
-          "destination": "channel",
-          "message_id": 83
-        },
-        "run_id": "48116080727"
-      },
       {
         "at": "2026-12-08T17:30:49.601570+00:00",
         "scheduled_at": "2026-12-08T17:30:31.000Z",
@@ -8707,6 +8696,15 @@
           "new_candidates": 17
         },
         "run_id": "48318689358"
+      },
+      {
+        "at": "2026-12-09T14:16:06.254132+00:00",
+        "scheduled_at": "2026-12-09T14:15:31.533Z",
+        "result": {
+          "idle": "daily_model_attempt_cap",
+          "new_candidates": 17
+        },
+        "run_id": "48321655261"
       }
     ],
     "previous_examined_count": 69,
