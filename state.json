@@ -7684,6 +7684,16 @@
         "tokens": [],
         "message_id": 83,
         "poll_id": "5242695763082877530"
+      },
+      {
+        "at": "2026-12-09T17:00:46.738944+00:00",
+        "kind": "poll",
+        "status": "pending",
+        "destination": "channel",
+        "event_key": "daily_poll_2026-12-09",
+        "poll_template": "wanted",
+        "source_hashes": [],
+        "tokens": []
       }
     ],
     "examined": {
