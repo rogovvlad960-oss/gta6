@@ -7753,10 +7753,6 @@
     },
     "errors": [
       {
-        "at": "2026-11-27T08:46:15.067010+00:00",
-        "code": "private_delivery_formatting_warning"
-      },
-      {
         "at": "2026-11-27T11:15:52.414210+00:00",
         "code": "RuntimeError"
       },
@@ -8150,6 +8146,10 @@
       },
       {
         "at": "2026-12-09T08:45:58.743230+00:00",
+        "code": "monthly_ai_budget_reached"
+      },
+      {
+        "at": "2026-12-09T09:00:54.682600+00:00",
         "code": "monthly_ai_budget_reached"
       }
     ],
