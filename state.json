@@ -7700,12 +7700,14 @@
       {
         "at": "2026-12-10T17:30:45.980984+00:00",
         "kind": "poll",
-        "status": "pending",
+        "status": "sent",
         "destination": "channel",
         "event_key": "daily_poll_2026-12-10",
         "poll_template": "first-trip",
         "source_hashes": [],
-        "tokens": []
+        "tokens": [],
+        "message_id": 85,
+        "poll_id": "5249174270277328401"
       }
     ],
     "examined": {
