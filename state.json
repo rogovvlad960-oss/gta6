@@ -8183,22 +8183,14 @@
     },
     "policy": "rumors-v3-media-queue",
     "last_check": {
-      "at": "2026-12-29T21:47:08.022101+00:00",
+      "at": "2026-12-30T01:41:29.575111+00:00",
       "result": {
-        "idle": "schedule_slot_already_checked"
+        "idle": "quiet_hours_moscow_01_08"
       },
       "trigger": "schedule"
     },
     "last_schedule_slot": "2026-12-30T00:45",
     "schedule_checks": [
-      {
-        "at": "2026-12-27T11:29:41.646220+00:00",
-        "result": {
-          "idle": "schedule_slot_already_checked"
-        },
-        "workflow": "Lester private post monitor",
-        "run_id": "52101790920"
-      },
       {
         "at": "2026-12-27T11:36:27.688799+00:00",
         "result": {
@@ -8430,6 +8422,14 @@
         },
         "workflow": "Lester Dossier newsroom",
         "run_id": "52620741011"
+      },
+      {
+        "at": "2026-12-30T01:41:29.575140+00:00",
+        "result": {
+          "idle": "quiet_hours_moscow_01_08"
+        },
+        "workflow": "Lester Dossier newsroom",
+        "run_id": "52656577595"
       }
     ],
     "external_clock_checks": [
