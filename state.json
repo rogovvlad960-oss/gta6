@@ -8189,7 +8189,7 @@
       },
       "trigger": "schedule"
     },
-    "last_schedule_slot": "2027-01-02T10:15",
+    "last_schedule_slot": "2027-01-02T10:30",
     "schedule_checks": [
       {
         "at": "2026-12-30T16:37:54.592104+00:00",
